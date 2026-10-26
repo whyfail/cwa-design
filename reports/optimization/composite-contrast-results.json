@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-08T01:25:44.753Z",
+  "generatedAt": "2026-10-26T16:04:11.834Z",
   "engine": "153.0.8010.12 (playwright)",
   "devicePixelRatio": 1,
   "base": "http://127.0.0.1:4173/cwa-design/",
@@ -26,8 +26,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 5.4489921654238,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-landscape-diagnostic.png",
+      "minimum": 5.492531729019994,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-landscape-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -38,8 +38,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 8.784438449730311,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-photo-light-diagnostic.png",
+      "minimum": 8.779642889849002,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-photo-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -51,11 +51,11 @@
       "sampleCount": 9,
       "failedCount": 4,
       "minimum": 3.9717316879766718,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-photo-dark-diagnostic.png",
       "failedSamples": [
         {
           "text": "专注于此刻的工作",
-          "contrast": 4.346107990093891,
+          "contrast": 4.334993014927992,
           "fontSize": "13px"
         },
         {
@@ -83,8 +83,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 4.579176346684238,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-photo-real-light-diagnostic.png",
+      "minimum": 4.590997950812073,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-photo-real-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -95,8 +95,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 4.875308454695447,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-photo-real-dark-diagnostic.png",
+      "minimum": 4.87949709974612,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -108,7 +108,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 12.603476942111177,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -119,8 +119,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 13.005062030726167,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-chart-diagnostic.png",
+      "minimum": 12.97353429454595,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -131,8 +131,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 10.61354559218267,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-checker-diagnostic.png",
+      "minimum": 10.634010616806755,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -144,7 +144,7 @@
       "sampleCount": 9,
       "failedCount": 1,
       "minimum": 4.46863592213685,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-split-diagnostic.png",
       "failedSamples": [
         {
           "text": "当前模式：专注",
@@ -162,7 +162,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 13.140410702523532,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-white-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -174,11 +174,11 @@
       "sampleCount": 9,
       "failedCount": 4,
       "minimum": 3.5433984317995173,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-black-diagnostic.png",
       "failedSamples": [
         {
           "text": "专注于此刻的工作",
-          "contrast": 3.838896729359639,
+          "contrast": 3.7884883221835857,
           "fontSize": "13px"
         },
         {
@@ -207,7 +207,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.915128300898132,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-landscape-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-landscape-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -219,7 +219,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 10.757074453674324,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-photo-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-photo-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -231,7 +231,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 7.720565512926444,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-photo-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -243,7 +243,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.204890229130543,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-photo-real-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-photo-real-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -255,7 +255,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.446310456383065,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-photo-real-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -267,7 +267,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 12.917552932302087,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -278,8 +278,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 13.08496488488351,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-chart-diagnostic.png",
+      "minimum": 13.076940809564464,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -290,8 +290,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 11.80130335996129,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-checker-diagnostic.png",
+      "minimum": 11.898796651170114,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -303,7 +303,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.112140039978316,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-split-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -315,7 +315,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 13.140410702523532,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-white-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -327,7 +327,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 7.361901895152056,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-frosted-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-frosted-black-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -338,12 +338,12 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 1,
-      "minimum": 3.456344877307275,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-landscape-diagnostic.png",
+      "minimum": 3.4927305084066287,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-landscape-diagnostic.png",
       "failedSamples": [
         {
           "text": "一段静谧的工作时光",
-          "contrast": 3.456344877307275,
+          "contrast": 3.4927305084066287,
           "fontSize": "13px"
         }
       ]
@@ -356,8 +356,8 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 7.362281750624482,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-photo-light-diagnostic.png",
+      "minimum": 7.419996432750873,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-photo-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -369,7 +369,7 @@
       "sampleCount": 9,
       "failedCount": 9,
       "minimum": 2.085492804908299,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-photo-dark-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
@@ -378,7 +378,7 @@
         },
         {
           "text": "专注于此刻的工作",
-          "contrast": 2.4043808697508418,
+          "contrast": 2.3844935032632875,
           "fontSize": "13px"
         },
         {
@@ -393,7 +393,7 @@
         },
         {
           "text": "允许桌面通知",
-          "contrast": 2.9332572717811214,
+          "contrast": 2.9371259398640355,
           "fontSize": "16px"
         },
         {
@@ -413,7 +413,7 @@
         },
         {
           "text": "一段静谧的工作时光",
-          "contrast": 2.1168744504569847,
+          "contrast": 2.1196707564038695,
           "fontSize": "13px"
         }
       ]
@@ -426,12 +426,12 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 3,
-      "minimum": 2.5117376185053124,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-photo-real-light-diagnostic.png",
+      "minimum": 2.5388214124527266,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-photo-real-light-diagnostic.png",
       "failedSamples": [
         {
           "text": "当前模式：专注",
-          "contrast": 3.394897685094726,
+          "contrast": 3.3856360986065117,
           "fontSize": "13px"
         },
         {
@@ -441,7 +441,7 @@
         },
         {
           "text": "一段静谧的工作时光",
-          "contrast": 2.5117376185053124,
+          "contrast": 2.5388214124527266,
           "fontSize": "13px"
         }
       ]
@@ -454,8 +454,8 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 3,
-      "minimum": 2.8098791964558405,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-photo-real-dark-diagnostic.png",
+      "minimum": 2.8348137237843503,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-photo-real-dark-diagnostic.png",
       "failedSamples": [
         {
           "text": "允许桌面通知",
@@ -469,7 +469,7 @@
         },
         {
           "text": "一段静谧的工作时光",
-          "contrast": 2.8098791964558405,
+          "contrast": 2.8348137237843503,
           "fontSize": "13px"
         }
       ]
@@ -483,7 +483,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 12.386271659933213,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -494,8 +494,8 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 11.845197103006711,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-chart-diagnostic.png",
+      "minimum": 11.856083489950919,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -507,7 +507,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 9.329732743793953,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-checker-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -519,7 +519,7 @@
       "sampleCount": 9,
       "failedCount": 8,
       "minimum": 2.5055009438397384,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-split-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
@@ -572,7 +572,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 13.140410702523532,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-white-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -584,7 +584,7 @@
       "sampleCount": 9,
       "failedCount": 9,
       "minimum": 1.7500602054738124,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-glass-clear-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-glass-clear-black-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
@@ -593,7 +593,7 @@
         },
         {
           "text": "专注于此刻的工作",
-          "contrast": 1.9515128323818605,
+          "contrast": 1.921539591926198,
           "fontSize": "13px"
         },
         {
@@ -642,7 +642,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-landscape-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-landscape-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -654,7 +654,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-photo-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-photo-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -666,7 +666,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-photo-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -678,7 +678,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-photo-real-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-photo-real-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -690,7 +690,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-photo-real-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -702,7 +702,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -714,7 +714,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-chart-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -726,7 +726,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-checker-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -738,7 +738,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-split-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -750,7 +750,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-white-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -762,7 +762,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.86843562746146,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-light-solid-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-light-solid-black-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -774,7 +774,7 @@
       "sampleCount": 4,
       "failedCount": 0,
       "minimum": 7.221605626164652,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-light-self-drawn-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-light-self-drawn-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -786,7 +786,7 @@
       "sampleCount": 4,
       "failedCount": 0,
       "minimum": 4.652800635052187,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-light-real-bright-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-light-real-bright-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -798,7 +798,7 @@
       "sampleCount": 4,
       "failedCount": 1,
       "minimum": 3.5095856691016705,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-light-real-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-light-real-dark-diagnostic.png",
       "failedSamples": [
         {
           "text": "Clear：媒体上的轻工具栏",
@@ -818,7 +818,7 @@
       "sampleCount": 4,
       "failedCount": 2,
       "minimum": 2.5055009438397384,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-light-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-light-split-diagnostic.png",
       "failedSamples": [
         {
           "text": "明暗之间",
@@ -845,7 +845,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 4.671995926242023,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-landscape-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-landscape-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -857,7 +857,7 @@
       "sampleCount": 9,
       "failedCount": 1,
       "minimum": 4.4253854775757615,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-photo-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-photo-light-diagnostic.png",
       "failedSamples": [
         {
           "text": "专注于此刻的工作",
@@ -875,7 +875,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 11.516910033645773,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-photo-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -887,7 +887,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 5.191513977786544,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-photo-real-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-photo-real-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -898,8 +898,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 6.182976305910526,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-photo-real-dark-diagnostic.png",
+      "minimum": 6.1156971759916425,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -911,7 +911,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 11.014529685296647,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -923,7 +923,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 7.919725300825591,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-chart-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -934,8 +934,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 4.85250154328385,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-checker-diagnostic.png",
+      "minimum": 4.862097872828103,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -947,7 +947,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 4.86904122389171,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-split-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -959,7 +959,7 @@
       "sampleCount": 9,
       "failedCount": 3,
       "minimum": 3.9103393034307135,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-white-diagnostic.png",
       "failedSamples": [
         {
           "text": "专注于此刻的工作",
@@ -987,7 +987,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 12.409494062587486,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-black-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -999,7 +999,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 7.40332440816417,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-landscape-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-landscape-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1010,8 +1010,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 7.301021003266053,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-photo-light-diagnostic.png",
+      "minimum": 7.278564610265714,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-photo-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1023,7 +1023,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 11.45486007378971,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-photo-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1035,7 +1035,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.090473137517755,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-photo-real-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-photo-real-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1047,7 +1047,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.708745065441459,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-photo-real-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1059,7 +1059,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 11.167505062645128,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1071,7 +1071,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 10.81824400168456,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-chart-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1082,8 +1082,8 @@
       "pressure": false,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 7.467915693445796,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-checker-diagnostic.png",
+      "minimum": 7.4919709624694155,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1095,7 +1095,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 8.324762547669097,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-split-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1107,7 +1107,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.666591459818521,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-white-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1119,7 +1119,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 11.89225656523793,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-frosted-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-frosted-black-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1131,7 +1131,7 @@
       "sampleCount": 9,
       "failedCount": 3,
       "minimum": 3.5014169100740413,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-landscape-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-landscape-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
@@ -1145,7 +1145,7 @@
         },
         {
           "text": "一段静谧的工作时光",
-          "contrast": 3.8946408608566863,
+          "contrast": 3.9370445564252408,
           "fontSize": "13px"
         }
       ]
@@ -1159,11 +1159,11 @@
       "sampleCount": 9,
       "failedCount": 4,
       "minimum": 3.2391960902005317,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-photo-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-photo-light-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
-          "contrast": 4.128897775547982,
+          "contrast": 4.118531758431652,
           "fontSize": "15px"
         },
         {
@@ -1173,7 +1173,7 @@
         },
         {
           "text": "背景音量",
-          "contrast": 3.9551989249908193,
+          "contrast": 4.052837315081493,
           "fontSize": "13px"
         },
         {
@@ -1192,7 +1192,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 13.463108481682246,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-photo-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1203,12 +1203,12 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 1,
-      "minimum": 3.8605631282000052,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-photo-real-light-diagnostic.png",
+      "minimum": 3.9008653934506548,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-photo-real-light-diagnostic.png",
       "failedSamples": [
         {
           "text": "专注于此刻的工作",
-          "contrast": 3.8605631282000052,
+          "contrast": 3.9008653934506548,
           "fontSize": "13px"
         }
       ]
@@ -1221,8 +1221,8 @@
       "pressure": true,
       "sampleCount": 9,
       "failedCount": 0,
-      "minimum": 5.029240778341954,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-photo-real-dark-diagnostic.png",
+      "minimum": 4.948251030234126,
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1234,7 +1234,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 12.400812719611842,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1246,7 +1246,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 5.6928551308457545,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-chart-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1258,7 +1258,7 @@
       "sampleCount": 9,
       "failedCount": 6,
       "minimum": 3.75233949289769,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-checker-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-checker-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
@@ -1272,7 +1272,7 @@
         },
         {
           "text": "64%",
-          "contrast": 4.340092129305251,
+          "contrast": 4.298534272869313,
           "fontSize": "13px"
         },
         {
@@ -1282,7 +1282,7 @@
         },
         {
           "text": "Quiet mountains",
-          "contrast": 4.318937437233457,
+          "contrast": 4.363754666061842,
           "fontSize": "13px"
         },
         {
@@ -1301,7 +1301,7 @@
       "sampleCount": 9,
       "failedCount": 4,
       "minimum": 3.582017174675966,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-split-diagnostic.png",
       "failedSamples": [
         {
           "text": "64%",
@@ -1315,7 +1315,7 @@
         },
         {
           "text": "当前模式：专注",
-          "contrast": 3.6334752814086433,
+          "contrast": 3.644478899247091,
           "fontSize": "13px"
         },
         {
@@ -1334,7 +1334,7 @@
       "sampleCount": 9,
       "failedCount": 9,
       "minimum": 2.8752425849535186,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-white-diagnostic.png",
       "failedSamples": [
         {
           "text": "让界面轻一点。",
@@ -1348,7 +1348,7 @@
         },
         {
           "text": "背景音量",
-          "contrast": 3.434946094001982,
+          "contrast": 3.4817536214384184,
           "fontSize": "13px"
         },
         {
@@ -1392,7 +1392,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 14.548767749856289,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-glass-clear-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-glass-clear-black-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1404,7 +1404,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-landscape-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-landscape-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1416,7 +1416,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-photo-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-photo-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1428,7 +1428,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-photo-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-photo-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1440,7 +1440,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-photo-real-light-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-photo-real-light-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1452,7 +1452,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-photo-real-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-photo-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1464,7 +1464,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-text-list-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-text-list-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1476,7 +1476,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-chart-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-chart-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1488,7 +1488,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-checker-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-checker-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1500,7 +1500,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-split-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1512,7 +1512,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-white-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-white-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1524,7 +1524,7 @@
       "sampleCount": 9,
       "failedCount": 0,
       "minimum": 6.302699316105244,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/lab-dark-solid-black-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/lab-dark-solid-black-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1536,7 +1536,7 @@
       "sampleCount": 4,
       "failedCount": 0,
       "minimum": 5.127184262447192,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-dark-self-drawn-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-dark-self-drawn-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1548,7 +1548,7 @@
       "sampleCount": 4,
       "failedCount": 0,
       "minimum": 4.751210424290871,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-dark-real-bright-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-dark-real-bright-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1560,7 +1560,7 @@
       "sampleCount": 4,
       "failedCount": 0,
       "minimum": 6.194823454087669,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-dark-real-dark-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-dark-real-dark-diagnostic.png",
       "failedSamples": []
     },
     {
@@ -1572,7 +1572,7 @@
       "sampleCount": 4,
       "failedCount": 1,
       "minimum": 3.644478899247091,
-      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-kcWHh7/clear-toolbar-dark-split-diagnostic.png",
+      "diagnostic": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-contrast-DFEapD/clear-toolbar-dark-split-diagnostic.png",
       "failedSamples": [
         {
           "text": "Clear：媒体上的轻工具栏",
@@ -1613,7 +1613,7 @@
       "theme": "light",
       "material": "glass-clear",
       "background": "landscape",
-      "minimum": 3.456344877307275,
+      "minimum": 3.4927305084066287,
       "failedCount": 1,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },
@@ -1621,7 +1621,7 @@
       "theme": "light",
       "material": "glass-clear",
       "background": "photo-light",
-      "minimum": 7.362281750624482,
+      "minimum": 7.419996432750873,
       "failedCount": 0,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },
@@ -1637,7 +1637,7 @@
       "theme": "light",
       "material": "glass-clear",
       "background": "photo-real-light",
-      "minimum": 2.5117376185053124,
+      "minimum": 2.5388214124527266,
       "failedCount": 3,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },
@@ -1645,7 +1645,7 @@
       "theme": "light",
       "material": "glass-clear",
       "background": "photo-real-dark",
-      "minimum": 2.8098791964558405,
+      "minimum": 2.8348137237843503,
       "failedCount": 3,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },
@@ -1661,7 +1661,7 @@
       "theme": "light",
       "material": "glass-clear",
       "background": "chart",
-      "minimum": 11.845197103006711,
+      "minimum": 11.856083489950919,
       "failedCount": 0,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },
@@ -1741,7 +1741,7 @@
       "theme": "dark",
       "material": "glass-clear",
       "background": "photo-real-light",
-      "minimum": 3.8605631282000052,
+      "minimum": 3.9008653934506548,
       "failedCount": 1,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },
@@ -1749,7 +1749,7 @@
       "theme": "dark",
       "material": "glass-clear",
       "background": "photo-real-dark",
-      "minimum": 5.029240778341954,
+      "minimum": 4.948251030234126,
       "failedCount": 0,
       "guidance": "Clear 全表单为刻意压力负例；正式用法是媒体轻工具栏（见 Clear 工具栏场景）。"
     },

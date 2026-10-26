@@ -1,4 +1,4 @@
-// 生成 packages/react/dist/metas.json：30 个组件的 registry 记录。
+// 生成 packages/react/dist/metas.json：33 个组件的 registry 记录。
 // Node 24 type-strip 直接运行（meta 为纯字面量 + import type）。由 build 流程调用。
 import { mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -21,9 +21,12 @@ const META_MODULES: Array<[dir: string, exportName: string]> = [
   ["separator", "separatorMeta"],
   ["badge", "badgeMeta"],
   ["avatar", "avatarMeta"],
+  ["avatar-group", "avatarGroupMeta"],
   ["card", "cardMeta"],
   ["spinner", "spinnerMeta"],
   ["skeleton", "skeletonMeta"],
+  ["progress", "progressMeta"],
+  ["pagination", "paginationMeta"],
   ["checkbox", "checkboxMeta"],
   ["radio-group", "radioGroupMeta"],
   ["switch", "switchMeta"],
@@ -60,11 +63,11 @@ for (const [dir, exportName] of META_MODULES) {
   metas.push(await loadMeta(dir, exportName));
 }
 
-if (metas.length !== 30) {
-  throw new Error(`应有 30 个 meta，实际 ${metas.length}`);
+if (metas.length !== 33) {
+  throw new Error(`应有 33 个 meta，实际 ${metas.length}`);
 }
 const ids = new Set(metas.map((m) => m.id));
-if (ids.size !== 30) {
+if (ids.size !== 33) {
   throw new Error("meta id 存在重复");
 }
 

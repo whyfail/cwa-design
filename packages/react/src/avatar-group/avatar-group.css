@@ -1,0 +1,47 @@
+/* AvatarGroup：负 margin 重叠 + surface 描边分隔；不创建玻璃，材质继承父表面。 */
+.cwa-design-avatar-group {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+}
+.cwa-design-avatar-group__item {
+  display: inline-flex;
+  flex: none;
+  border-radius: 9999px;
+  box-shadow: 0 0 0 2px var(--cwa-design-color-surface);
+}
+.cwa-design-avatar-group__item + .cwa-design-avatar-group__item {
+  margin-inline-start: -0.375rem;
+}
+.cwa-design-avatar-group__overflow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: color-mix(in srgb, var(--cwa-design-color-text) 12%, transparent);
+  color: var(--cwa-design-color-text-muted);
+  font-family: var(--cwa-design-font-family);
+  font-weight: 590;
+  user-select: none;
+  font-variant-numeric: tabular-nums;
+}
+.cwa-design-avatar-group__overflow--sm {
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: var(--cwa-design-font-size-caption);
+}
+.cwa-design-avatar-group__overflow--md {
+  width: 2.5rem;
+  height: 2.5rem;
+  font-size: var(--cwa-design-font-size-caption);
+}
+.cwa-design-avatar-group__overflow--lg {
+  width: 3.5rem;
+  height: 3.5rem;
+  font-size: var(--cwa-design-font-size-body);
+}
+@media (prefers-contrast: more) {
+  .cwa-design-avatar-group__item {
+    box-shadow: 0 0 0 2px var(--cwa-design-color-border-strong);
+  }
+}

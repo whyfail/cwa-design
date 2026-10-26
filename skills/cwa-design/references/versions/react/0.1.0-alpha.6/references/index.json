@@ -1,0 +1,393 @@
+{
+  "schemaVersion": "1.1.0",
+  "libraryVersion": "0.1.0-alpha.6",
+  "registryDigest": "sha256:d1ca35585378d4c8e12e8d2f3838afc9e4c610996fa53d57ad83a7a7caf501f8",
+  "digestMethod": "sha256-raw-file-bytes",
+  "files": [
+    {
+      "path": "components.md",
+      "contentDigest": "sha256:ecb6e1568e52d52ac9f556877bfd3871610f4035a40997c4125d1ea728a27b37",
+      "byteSize": 3925
+    },
+    {
+      "path": "contracts/alert.json",
+      "contentDigest": "sha256:dcaebcd23f9c6699cada78f16763f2182bd22af4c132485f96e3d5e7599eb996",
+      "byteSize": 1453
+    },
+    {
+      "path": "contracts/avatar.json",
+      "contentDigest": "sha256:fd832dcfe3f1ea53966e3593e9f71c6c44b82baa2bd6942230a2a95979bd6e80",
+      "byteSize": 1318
+    },
+    {
+      "path": "contracts/badge.json",
+      "contentDigest": "sha256:5b5c74838acc3b9189956b569b61a7748851ff1b3c3a2fee64f094ebf733cd92",
+      "byteSize": 1309
+    },
+    {
+      "path": "contracts/button.json",
+      "contentDigest": "sha256:8c06ef9651e7145ee21ceff0604afcbcfcecde76dbf341699729fed2a11543ba",
+      "byteSize": 1931
+    },
+    {
+      "path": "contracts/card.json",
+      "contentDigest": "sha256:f31982c3859adca554d78fa3222bbfa639c49028d10220e9002f2fbc2bc8c5ca",
+      "byteSize": 3184
+    },
+    {
+      "path": "contracts/checkbox.json",
+      "contentDigest": "sha256:a43e57abecf9689069283b447369fc706b2ca16923683d28cbaba4fdd4b6da27",
+      "byteSize": 1301
+    },
+    {
+      "path": "contracts/dialog.json",
+      "contentDigest": "sha256:ddb445fe37dc00c227d4252fe001cc59332b786c1a581255c05a7877653ddf70",
+      "byteSize": 3976
+    },
+    {
+      "path": "contracts/dropdown-menu.json",
+      "contentDigest": "sha256:c0e2d9527b489a3bfc597e0212d8d204dc2864b2a4ec4c739613bb55b104b563",
+      "byteSize": 7218
+    },
+    {
+      "path": "contracts/field.json",
+      "contentDigest": "sha256:3227d327c8e97e7ec575cd763c93e5f8da662b300bbe07f4b27f3003a3e004c8",
+      "byteSize": 1485
+    },
+    {
+      "path": "contracts/heading.json",
+      "contentDigest": "sha256:394520e9f376f83a36ac4583c08a5550ff60d8b50896c22f1d881eeabee59890",
+      "byteSize": 1349
+    },
+    {
+      "path": "contracts/icon-button.json",
+      "contentDigest": "sha256:8eccf50abdb7dfd8d2a0dd5c84060081be2481d815b62b17f33035c84e10dcde",
+      "byteSize": 1884
+    },
+    {
+      "path": "contracts/input.json",
+      "contentDigest": "sha256:e4fbaa501a6e1c1274d03978cfe8dd258544d2bfee0ce3d68000b1bcf84a65e9",
+      "byteSize": 1301
+    },
+    {
+      "path": "contracts/pagination.json",
+      "contentDigest": "sha256:63501996662c11e441c0c134bcd70f74fd4c2442b90d01494044b141610780b5",
+      "byteSize": 1395
+    },
+    {
+      "path": "contracts/popover.json",
+      "contentDigest": "sha256:eebe9f615975e034513131a6dd54beb6622c75e4fcd972dc8aae5862658798ba",
+      "byteSize": 4077
+    },
+    {
+      "path": "contracts/progress.json",
+      "contentDigest": "sha256:2175ddf097650a26dd9965a039d7534f5b3fd9a027c55b11fd631971868ae00e",
+      "byteSize": 1331
+    },
+    {
+      "path": "contracts/provider.json",
+      "contentDigest": "sha256:128a81dc5d44a61477c52fb3f0af3c8561884259d964c0d7e34a7df4d0d1f346",
+      "byteSize": 2249
+    },
+    {
+      "path": "contracts/radio-group.json",
+      "contentDigest": "sha256:6e5c097c506260eff07c6bbe42f001e6d966492e959941f4e54e65d03a3041f3",
+      "byteSize": 1992
+    },
+    {
+      "path": "contracts/segmented-control.json",
+      "contentDigest": "sha256:c11230f075571aa82dd8c4ff6cf79c5a2dbfa66b8b8dd0ff8ee7188613126048",
+      "byteSize": 1561
+    },
+    {
+      "path": "contracts/select.json",
+      "contentDigest": "sha256:c3916f7e27e75033b99877a48dd8705a8e04995343852778247b6eff8e854fde",
+      "byteSize": 8861
+    },
+    {
+      "path": "contracts/separator.json",
+      "contentDigest": "sha256:f1c9ff026e73e286c14851740e02bd8382b482ac567bcb108f3aa89726504c1a",
+      "byteSize": 1169
+    },
+    {
+      "path": "contracts/sheet.json",
+      "contentDigest": "sha256:354449297e89d4b14e1e81b2d4aa96326c4652b4eea13aa618a4db95a4aa4ca0",
+      "byteSize": 4399
+    },
+    {
+      "path": "contracts/skeleton.json",
+      "contentDigest": "sha256:db88443d93956cabc1205d848594aa0a8147d28919933c0b3f2cf87bf2242074",
+      "byteSize": 1061
+    },
+    {
+      "path": "contracts/slider.json",
+      "contentDigest": "sha256:eb6b5d8a22a154589195aae280010416ceb71f70ec62fd0e26f9052eb87babed",
+      "byteSize": 1274
+    },
+    {
+      "path": "contracts/spinner.json",
+      "contentDigest": "sha256:942dabb1118cabd61286973eda06dcc25e780f4e49e25529ca185a5b80093ed4",
+      "byteSize": 1041
+    },
+    {
+      "path": "contracts/stack.json",
+      "contentDigest": "sha256:3d9d1e89d0922eb8120ab67a7bbed4f66e64ff8274cd75d1f96dfb654c61ed55",
+      "byteSize": 1491
+    },
+    {
+      "path": "contracts/surface.json",
+      "contentDigest": "sha256:661a534cbea70b8ec3d8bc4f78c08aec4a49f542a09b9a87cc3e76b90a6a94e4",
+      "byteSize": 2338
+    },
+    {
+      "path": "contracts/switch.json",
+      "contentDigest": "sha256:0d84a3dabe0498a3432ea5ce12e4ceb7494ec98dd28723a66e469387c4f738ae",
+      "byteSize": 1254
+    },
+    {
+      "path": "contracts/tabs.json",
+      "contentDigest": "sha256:1d1a07be2368b92e758fd454b865531b0245581c42aaf114a8b06f12f7fe12ea",
+      "byteSize": 4881
+    },
+    {
+      "path": "contracts/text.json",
+      "contentDigest": "sha256:6c04c48397510fba83fd52933aef46caeddbed3592ddf5ffa89c463679102fbb",
+      "byteSize": 1421
+    },
+    {
+      "path": "contracts/textarea.json",
+      "contentDigest": "sha256:6ff2fcdd92017b89e0dffc49c93d3526c535c37a5022a3d905d8f5dcfeaf3e78",
+      "byteSize": 1311
+    },
+    {
+      "path": "contracts/toast.json",
+      "contentDigest": "sha256:9407afcfdfa0cafda448cab2b593b664899ed3c12c51ea7125803eaf0df420c9",
+      "byteSize": 1264
+    },
+    {
+      "path": "contracts/tooltip.json",
+      "contentDigest": "sha256:9348e18ac568c99f8603b4918f3708edefc80c7de85cb5065dfc1740c6bd6292",
+      "byteSize": 1234
+    },
+    {
+      "path": "examples.json",
+      "contentDigest": "sha256:a5c25b9ea44b9e77ed919252511614b314bf1791a51580799af97728d138802a",
+      "byteSize": 16805
+    },
+    {
+      "path": "examples/alert-basic.tsx",
+      "contentDigest": "sha256:04729840b4006bb61f15a68ff5c0b563dfbad175a154b93bd07ac851fba1084d",
+      "byteSize": 584
+    },
+    {
+      "path": "examples/avatar-basic.tsx",
+      "contentDigest": "sha256:0b6f38aa9979061b1394a6a156c68196b8ba5fd387b3e8ecb84d8811f98a0644",
+      "byteSize": 365
+    },
+    {
+      "path": "examples/badge-basic.tsx",
+      "contentDigest": "sha256:0e5711dbccda7e72a4e18f0dc50c135b2478e70feefa0d7d1bbee3da483dc72b",
+      "byteSize": 439
+    },
+    {
+      "path": "examples/button-basic.tsx",
+      "contentDigest": "sha256:0c141d8dad240e263db64a298a1543bf478ed5674e9a2137598005124a7689eb",
+      "byteSize": 324
+    },
+    {
+      "path": "examples/button-loading.tsx",
+      "contentDigest": "sha256:d311e0b1d527fb82c8ba571b392f9d2ae1d3d9a9bcba8998df4f5b7584b05e32",
+      "byteSize": 488
+    },
+    {
+      "path": "examples/card-basic.tsx",
+      "contentDigest": "sha256:e1416406f09729d6ccd188c7a8b1239080aff90fc31174aef4ffb441b0d3e071",
+      "byteSize": 780
+    },
+    {
+      "path": "examples/checkbox-basic.tsx",
+      "contentDigest": "sha256:052b2b3e539726d6e28a6a2b1c2626fedabc6af0c633282569a989c4af42f117",
+      "byteSize": 281
+    },
+    {
+      "path": "examples/dialog-basic.tsx",
+      "contentDigest": "sha256:ac6c1f9351fdc7b100245523bbe0fb04864e5d6b67943e9f815dd39cb538c33b",
+      "byteSize": 700
+    },
+    {
+      "path": "examples/dropdown-menu-basic.tsx",
+      "contentDigest": "sha256:93b8e12dc506a6a1f6791d591f1b6f65f04c71d7478c9017a16569be5d5a74fd",
+      "byteSize": 968
+    },
+    {
+      "path": "examples/field-basic.tsx",
+      "contentDigest": "sha256:3a648a23e49ee994d34dd638ca6785e78822196041a066e79c6e141073116ab9",
+      "byteSize": 352
+    },
+    {
+      "path": "examples/heading-basic.tsx",
+      "contentDigest": "sha256:b0f87b98d93923b1dd0e2335db45a1b22abc96716fcf2dde37e08d0017e3cecd",
+      "byteSize": 388
+    },
+    {
+      "path": "examples/icon-button-basic.tsx",
+      "contentDigest": "sha256:02963b83165f4c7af9f3ce17187294b2843b0fa2604f17265b6859e538862454",
+      "byteSize": 469
+    },
+    {
+      "path": "examples/input-basic.tsx",
+      "contentDigest": "sha256:a2fa4c7c8dfe22e2fa2c64b36067c671851ae6aa1e336a522783c8086d683caa",
+      "byteSize": 332
+    },
+    {
+      "path": "examples/pagination-basic.tsx",
+      "contentDigest": "sha256:a7e78fc7e8b9695bad7ea1a78712ef3f02d0c81e71eff302fc3e25c4d0e761ff",
+      "byteSize": 528
+    },
+    {
+      "path": "examples/popover-basic.tsx",
+      "contentDigest": "sha256:47b780ea2f5a9b91dda247a942ee0718e22a4ccb358f7bcb694a612647f22fc5",
+      "byteSize": 761
+    },
+    {
+      "path": "examples/progress-basic.tsx",
+      "contentDigest": "sha256:6ae45d99e509a334e2c90dc79f2a55d62fedab5e30aaab79d21342b823bbd80c",
+      "byteSize": 489
+    },
+    {
+      "path": "examples/provider-basic.tsx",
+      "contentDigest": "sha256:05a47e6725ddb2ab891f7f8deb13fd75e0d43b86cac4eeec7248637696908e54",
+      "byteSize": 344
+    },
+    {
+      "path": "examples/radio-group-basic.tsx",
+      "contentDigest": "sha256:0a3c71e78266b14f472fe95c08548ad833534b34c21ed2bf4bd947cea03b560f",
+      "byteSize": 501
+    },
+    {
+      "path": "examples/segmented-control-basic.tsx",
+      "contentDigest": "sha256:e88c4baf0a7634a10800b1d40a33cc9da348015e8130f3edb489ae9430fe5b19",
+      "byteSize": 437
+    },
+    {
+      "path": "examples/select-basic.tsx",
+      "contentDigest": "sha256:59ba00c9968f2f05c1d396b3a14b4c175d2f9841d905283ac2cff8a64dc8094e",
+      "byteSize": 640
+    },
+    {
+      "path": "examples/separator-basic.tsx",
+      "contentDigest": "sha256:0f6bbc036da7804aca8f92fd5fa5d6bdb67352369768fda5dab7dd2b8cc1218c",
+      "byteSize": 342
+    },
+    {
+      "path": "examples/sheet-basic.tsx",
+      "contentDigest": "sha256:24fe7a909216ce4b604ac53172c784d0fa81994cc06c263c06e3a765def58c74",
+      "byteSize": 691
+    },
+    {
+      "path": "examples/skeleton-basic.tsx",
+      "contentDigest": "sha256:ef18e5b2fe3584cafb4fe1635ae11080d0756954b5960f0acc53665b32b454b3",
+      "byteSize": 373
+    },
+    {
+      "path": "examples/slider-basic.tsx",
+      "contentDigest": "sha256:d740b21b062b5e3b012264984d54247f290845b6d2e248c2180386938709bbd1",
+      "byteSize": 269
+    },
+    {
+      "path": "examples/spinner-basic.tsx",
+      "contentDigest": "sha256:d3b6b1b4b9fe81a036c1657836beb1bb8cb13b1d03e4c5c26eca5d01ca767f62",
+      "byteSize": 369
+    },
+    {
+      "path": "examples/stack-basic.tsx",
+      "contentDigest": "sha256:ad90925ddf89653e35f0c3bdac63b1554c0fecf1246d9527d0d685a8299c5942",
+      "byteSize": 345
+    },
+    {
+      "path": "examples/surface-basic.tsx",
+      "contentDigest": "sha256:0e358f5029d104a234bb73ad2fbd7bf5aebe1b4b823143febde3afe5b5bc7aed",
+      "byteSize": 329
+    },
+    {
+      "path": "examples/surface-clear-toolbar.tsx",
+      "contentDigest": "sha256:56e225a98ce1e6793f74adedb765f3a2794cb7a2af67e1510b74d497e54928af",
+      "byteSize": 2415
+    },
+    {
+      "path": "examples/switch-basic.tsx",
+      "contentDigest": "sha256:72bee1e9136db6b6b92a9e55350c66060e792b1c6e289d5e80ac9eda0bd91992",
+      "byteSize": 275
+    },
+    {
+      "path": "examples/tabs-basic.tsx",
+      "contentDigest": "sha256:9582fd0977571564f89574e6d42c1595c408c1f53cdb4db7a57578e1425ee21e",
+      "byteSize": 649
+    },
+    {
+      "path": "examples/text-basic.tsx",
+      "contentDigest": "sha256:cf7a2240968842fb26050dfed3156a5b3194c5669928eb91d399bb40f200e207",
+      "byteSize": 394
+    },
+    {
+      "path": "examples/textarea-basic.tsx",
+      "contentDigest": "sha256:9b5d1694f082fda57053cecaa97a747fa13e3d622075425de5d9d5971a02becb",
+      "byteSize": 443
+    },
+    {
+      "path": "examples/toast-basic.tsx",
+      "contentDigest": "sha256:0729f16fa85ef390f355aeefcc405a051a04508caaf72f5ce823a06cab83f5c9",
+      "byteSize": 536
+    },
+    {
+      "path": "examples/tooltip-basic.tsx",
+      "contentDigest": "sha256:4ee7c3e724e1fd43d51fa6a76d5d4dc91ec8ff9792406c986bb56a192e812396",
+      "byteSize": 316
+    },
+    {
+      "path": "manifest.json",
+      "contentDigest": "sha256:152bbb3da5346eb6bc13213abc039e6314de7525fa9a2b06333d0699980874a3",
+      "byteSize": 131173
+    },
+    {
+      "path": "overview.md",
+      "contentDigest": "sha256:57801f02db4eab9ab2e0b9ce438d8887445b049b173c38ab973627e48cd7d54d",
+      "byteSize": 581
+    },
+    {
+      "path": "recipes.json",
+      "contentDigest": "sha256:667e03fadfada7dcde895ff4c6e3b269f2bd1adbc5dad42427c92cdbf23abf1b",
+      "byteSize": 2608
+    },
+    {
+      "path": "recipes/account-panel.tsx",
+      "contentDigest": "sha256:c9495a67818b341e1fc056826d48cf48c63b77351056ed896d2d55b106e6b59c",
+      "byteSize": 5792
+    },
+    {
+      "path": "recipes/ai-workspace.tsx",
+      "contentDigest": "sha256:06388ccbac3b26b044f6ca0563491aef5351d2bb34b0f1781b2e28ece795513d",
+      "byteSize": 9742
+    },
+    {
+      "path": "recipes/media-toolbar.tsx",
+      "contentDigest": "sha256:0b395aaca45ea0b7ace0b24af992f16918a8eba769f44682710a6e560157e2d1",
+      "byteSize": 5853
+    },
+    {
+      "path": "recipes/recipe-scope.tsx",
+      "contentDigest": "sha256:d519dbcb586cd5b5690205b9da5b07aa14d937f17b59c800862b72dca272e05d",
+      "byteSize": 294
+    },
+    {
+      "path": "recipes/settings.tsx",
+      "contentDigest": "sha256:f25757de8e572a08d7be8e26f2bf3d8fc51a7963099b43199b7405aff12eb96c",
+      "byteSize": 4579
+    },
+    {
+      "path": "tokens.json",
+      "contentDigest": "sha256:7d8042a3fcce9707fd5723e655a3c0c7654e3382a6e358a8dea46ac0ceacd346",
+      "byteSize": 17025
+    }
+  ]
+}

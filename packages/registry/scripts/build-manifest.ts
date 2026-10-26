@@ -297,8 +297,8 @@ export function buildManifest(outputDirectory = registryDist): {
   const components = rawMetas.map((meta) =>
     componentRecordSchema.parse({ ...meta, libraryVersion }),
   );
-  if (components.length !== 30 || new Set(components.map((record) => record.id)).size !== 30)
-    throw new Error("Registry requires 30 unique components");
+  if (components.length !== 33 || new Set(components.map((record) => record.id)).size !== 33)
+    throw new Error("Registry requires 33 unique components");
   validateComponentApis(components);
   const versionDir = path.join(outputDirectory, "manifest", "react", libraryVersion);
   const existingPath = path.join(versionDir, "manifest.json");

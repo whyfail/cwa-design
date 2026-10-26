@@ -1,168 +1,183 @@
 {
   "schemaVersion": "1.1.0",
-  "libraryVersion": "0.1.0-alpha.4",
-  "registryDigest": "sha256:89fa672035ff6dded40573b81274804d8eb2ed6aa8473a30329912a769c9202a",
+  "libraryVersion": "0.1.0-alpha.7",
+  "registryDigest": "sha256:d61af8252c81be3fb05838dea85f4cbd705e27dcdf7e5223ed2996d1faf7b67c",
   "digestMethod": "sha256-raw-file-bytes",
   "files": [
     {
       "path": "components.md",
-      "contentDigest": "sha256:ae74487cbba8ff772e86afb9ee1cdc6cb9320d3b4348ca6ece53bc446315e37b",
-      "byteSize": 3636
+      "contentDigest": "sha256:6ee3df7124f0cf4837bfa7c6bee55662f5503b25da2a154fb1e125996771fe16",
+      "byteSize": 4066
     },
     {
       "path": "contracts/alert.json",
-      "contentDigest": "sha256:6e65f881a44bbdc1964104712d01797621d4aaf5f5f922c9a47f9a08bb14a736",
+      "contentDigest": "sha256:33a2e6fce71a215c13d335335a445565c061c8b8542e946fe77db34125a363ca",
       "byteSize": 1453
     },
     {
+      "path": "contracts/avatar-group.json",
+      "contentDigest": "sha256:eb940ea2519889221ee8df90cbb65963da676178de337487389b1a809a176131",
+      "byteSize": 1195
+    },
+    {
       "path": "contracts/avatar.json",
-      "contentDigest": "sha256:d88ab3d62833ae8c3a1695ea4de71b4bd0ea9ae43e60a1c50af84bc06ad72f1c",
+      "contentDigest": "sha256:0e0b2a667752490e89de564355cd61f5e8ad6d0bad5c1bf125b702f6f481e60a",
       "byteSize": 1318
     },
     {
       "path": "contracts/badge.json",
-      "contentDigest": "sha256:b1f17272837e8c57c92485b9d77f419bc1a09a1732f3e561500a1187b6b7be89",
+      "contentDigest": "sha256:a24f1887e2095203596abd6a2942819da6de14316e66eb17f2b17292ba792b70",
       "byteSize": 1309
     },
     {
       "path": "contracts/button.json",
-      "contentDigest": "sha256:f31a8d353f4a7e81353bb0f9d02c37fa60c1b45e605caaeee9f3c37d6ecdd4d8",
+      "contentDigest": "sha256:cf2df20d61b425de4a9b2d297cda23f588714d3139bbb4aa00320b0698b37ac1",
       "byteSize": 1931
     },
     {
       "path": "contracts/card.json",
-      "contentDigest": "sha256:45aef9730501e4b128bb836ab49c14c373bacc480cd29f238b9618ca12036b6a",
+      "contentDigest": "sha256:8899a09363138e4128b741c9a6a9b8769acb022eb0a3fb5644fe306c75340f76",
       "byteSize": 3184
     },
     {
       "path": "contracts/checkbox.json",
-      "contentDigest": "sha256:839f230c2ee732288c4a6e2aded94601f066529944e68b1ba5c8e78f384406cd",
+      "contentDigest": "sha256:e991fe1475bc317cc409fe981cf5c7197adffe03de8f8e45aa4b8cf0f75062ce",
       "byteSize": 1301
     },
     {
       "path": "contracts/dialog.json",
-      "contentDigest": "sha256:d571ce1afabeb3bf6766a891b155b390c9ff49e43d7c63835b5f03b39096aa36",
+      "contentDigest": "sha256:3674ba732d1b0f6507b0d0e7b1ee603ace5cb0a58e648de45cce548fc6d59094",
       "byteSize": 3976
     },
     {
       "path": "contracts/dropdown-menu.json",
-      "contentDigest": "sha256:c54f208b53d5f1942eb1cd7072cf7152da453bce4f3ea7ecd76f9642fee069e9",
+      "contentDigest": "sha256:0306eee325e2b9d85d8822bff61b26574841127a14833bad475a29261d93448b",
       "byteSize": 7218
     },
     {
       "path": "contracts/field.json",
-      "contentDigest": "sha256:647b38df55844e5c022cdb4e8163575a69d63520bede9cb37ab2845fdf6f870d",
+      "contentDigest": "sha256:25c905826b25287e155573b97bd7727b3d9afcdbad9b9bc56e261b11ce7a0028",
       "byteSize": 1485
     },
     {
       "path": "contracts/heading.json",
-      "contentDigest": "sha256:cb860ddfd0597f1b47bc80d06c676fc9e54f6663f96fd762d368c55e47c55526",
+      "contentDigest": "sha256:ec95aeb5ee9e7029d769b38125fc26688d3616cf979e669b7b81264c8f6cf20d",
       "byteSize": 1349
     },
     {
       "path": "contracts/icon-button.json",
-      "contentDigest": "sha256:b1622deb06923a56ff17c4f672ff62c844c4027b821069c17eea620e4627ca4e",
+      "contentDigest": "sha256:b4263181be786501e382fb003e6de4e1af717cc30b83bf5b2530cf2302a0787d",
       "byteSize": 1884
     },
     {
       "path": "contracts/input.json",
-      "contentDigest": "sha256:554d1e5562a1f8f4bb58f4e63e4811cb42945b4f7edc878646379fc0f975f4f7",
+      "contentDigest": "sha256:9b1b96f032880cb24f00bf820d8d6c04282642383ab652349bc34ccfbc9125dd",
       "byteSize": 1301
     },
     {
+      "path": "contracts/pagination.json",
+      "contentDigest": "sha256:be45fdb2c10bb063520c5a88fcf2543b878be01a7bf96eb3f550aafefb72f505",
+      "byteSize": 1395
+    },
+    {
       "path": "contracts/popover.json",
-      "contentDigest": "sha256:b8d087e1c2b36a21ed6589dbd92754d27b720143e1f488fc24348c1e07434807",
+      "contentDigest": "sha256:73b4fc759f5416201e15a8328ae3133d2c4700249aac1c9d4c306281c5dfc628",
       "byteSize": 4077
     },
     {
+      "path": "contracts/progress.json",
+      "contentDigest": "sha256:5ae3bbe80405edb8d1ead888ee121d80ef8c9461579228d6043a233ef78bc628",
+      "byteSize": 1331
+    },
+    {
       "path": "contracts/provider.json",
-      "contentDigest": "sha256:8ff61fc01e4f76e13f63d77de8e28f881b9cbbdefe8073ed21193c53cec4997a",
+      "contentDigest": "sha256:01dc6af949e89e21324130fb8fdd5871bc8ba18d4a2fb97a7a6a85a4233b195e",
       "byteSize": 2249
     },
     {
       "path": "contracts/radio-group.json",
-      "contentDigest": "sha256:daf3cd6366f063d41eff52b6a1d6ae71e8da83a3e839694867d584da0c8bbed3",
+      "contentDigest": "sha256:55abb624a6898822403b36525047d401ed2353b32f5f26c6c9c6de1b648be9df",
       "byteSize": 1992
     },
     {
       "path": "contracts/segmented-control.json",
-      "contentDigest": "sha256:59777b4610626e632c4f3af15ce84402313b07efdb9f0bf8caeb590a620849a2",
+      "contentDigest": "sha256:634431b2ce889623b151b02494c7b5a401f70d85a5b9b1ce2b6aab9b65124228",
       "byteSize": 1561
     },
     {
       "path": "contracts/select.json",
-      "contentDigest": "sha256:88a5b5b6cdbbec95b67641b620dd8c9acffc6db128c0f5c43224d1beebb24bbe",
+      "contentDigest": "sha256:5164bcfc3fab95c000ea5e432f5a309cbc29edd04fa4c93cb9e7dae23acdf789",
       "byteSize": 8861
     },
     {
       "path": "contracts/separator.json",
-      "contentDigest": "sha256:1a94950df0a2f65629004052577784a41a40d8b8f2118fe927fda675fe510875",
+      "contentDigest": "sha256:14acfb3623e1cf7746969fea22ff7dbad08a1c7bd51217dc1e506949658333c8",
       "byteSize": 1169
     },
     {
       "path": "contracts/sheet.json",
-      "contentDigest": "sha256:d906e3367e31905302f327080d4c6ced7a4b858a9336d7d61d7d6951f579fb47",
+      "contentDigest": "sha256:b389e5c57a0978282ced9f942f88d5fe94d8d9190c6dbbb43ceee3e4ec1016b0",
       "byteSize": 4399
     },
     {
       "path": "contracts/skeleton.json",
-      "contentDigest": "sha256:883b618d77b98115c12094961907b95c27a62e43f3b77153b51aea25aab214fb",
+      "contentDigest": "sha256:3a45014955d58b5c1305042f4a5c4643186901ca3d96bbe903289bacd11c1b7c",
       "byteSize": 1061
     },
     {
       "path": "contracts/slider.json",
-      "contentDigest": "sha256:a6033446dcdcb2fd563033dfe9938ef6a84e0cfa00054e0d97b91df9b792ad4c",
+      "contentDigest": "sha256:7698888f4caad4afaf0abb80040ab92da412ce2a7d91ddfff0c290f20880c28b",
       "byteSize": 1274
     },
     {
       "path": "contracts/spinner.json",
-      "contentDigest": "sha256:b73f093e50f6d2c4f60d2562055799949afb78e7700de8605caf6d41dc28d074",
+      "contentDigest": "sha256:c21f5f83bf92374ef9cef37d8081be9345b8c4cde61105e6497224ebccdacd5a",
       "byteSize": 1041
     },
     {
       "path": "contracts/stack.json",
-      "contentDigest": "sha256:139d8a1594d7d5cd6d6834ff445f9ff58225a7cc2552bd9b2ab6cb5604b19804",
+      "contentDigest": "sha256:9f992de133f34e564e845d5ae5d0ec2686ef68187c025d1d646cb7aded13e001",
       "byteSize": 1491
     },
     {
       "path": "contracts/surface.json",
-      "contentDigest": "sha256:b1fe3fd2ecd2065c93691625b1abf91cd4e5099643ad990c11013ac98190b5b2",
+      "contentDigest": "sha256:b87bb0c33b05333357795e90e26fe577c5f9781cc0f4e913ce8687f7aba7f958",
       "byteSize": 2338
     },
     {
       "path": "contracts/switch.json",
-      "contentDigest": "sha256:eea1ee730b05aeb59d7dee1a637f17b27c7b7c5c943afca91bff13c2a2e2a692",
+      "contentDigest": "sha256:89a430a20cc320887f5a2b2172926ce94f32e852fdc59e54792f4d0222596841",
       "byteSize": 1254
     },
     {
       "path": "contracts/tabs.json",
-      "contentDigest": "sha256:9cfd843fcd57d746a8d847b17748121e0f5268874d708e607cbdfc862b68445f",
+      "contentDigest": "sha256:5e33f8ebefbb06ed975446bdb5f9161eb2f89a667a122ce73f4df774b4898e83",
       "byteSize": 4881
     },
     {
       "path": "contracts/text.json",
-      "contentDigest": "sha256:30f5507c9dd90039cc6ef1fbc5fb9ab1140ac298ad14ba87406b9ee1c53f9723",
+      "contentDigest": "sha256:df291337c6afafb9f82e250343f817d5a23ba9392fabab27277128e18cc5cab7",
       "byteSize": 1421
     },
     {
       "path": "contracts/textarea.json",
-      "contentDigest": "sha256:6256ef69194479b7a46b14a605cbd0e78ad23374315e280963c6ed251aab1d77",
+      "contentDigest": "sha256:220ace61c2e342fd07a7d0079d9129be291592b597efb33151375b2de5526d1b",
       "byteSize": 1311
     },
     {
       "path": "contracts/toast.json",
-      "contentDigest": "sha256:7deb0212551adb821b1761a8a5e2a62614aeceb7ba212b9e4d8d9001e6b5c034",
+      "contentDigest": "sha256:8ce12a9badb1b01b0a10c14e965fcf8268efc4293e1ab44af48d26d2b35d9e76",
       "byteSize": 1264
     },
     {
       "path": "contracts/tooltip.json",
-      "contentDigest": "sha256:eb2db56d14f51a8957746420ea7cfca1b00332385a17c9e4b97f46a5ad5b1d0b",
+      "contentDigest": "sha256:01ada2b5ab8676dfd747c8eec48bf69583c907e05604f3a638a2838c23d74a56",
       "byteSize": 1234
     },
     {
       "path": "examples.json",
-      "contentDigest": "sha256:25fa03ea6efc95c3a6de13a4b2cb737fa857972f0b0ef0c1a03a94cfc5fc28e7",
-      "byteSize": 15794
+      "contentDigest": "sha256:3f9539dbe9a8fd369d7d44bb962cca0b5ebe970f87859a5751b85bda029c96c4",
+      "byteSize": 17317
     },
     {
       "path": "examples/alert-basic.tsx",
@@ -173,6 +188,11 @@
       "path": "examples/avatar-basic.tsx",
       "contentDigest": "sha256:0b6f38aa9979061b1394a6a156c68196b8ba5fd387b3e8ecb84d8811f98a0644",
       "byteSize": 365
+    },
+    {
+      "path": "examples/avatar-group-basic.tsx",
+      "contentDigest": "sha256:f9cf7fcdd72bb1d25dbc6061b89ba4beb6c9884b2423a086a011691d7163f7cd",
+      "byteSize": 815
     },
     {
       "path": "examples/badge-basic.tsx",
@@ -230,9 +250,19 @@
       "byteSize": 332
     },
     {
+      "path": "examples/pagination-basic.tsx",
+      "contentDigest": "sha256:a7e78fc7e8b9695bad7ea1a78712ef3f02d0c81e71eff302fc3e25c4d0e761ff",
+      "byteSize": 528
+    },
+    {
       "path": "examples/popover-basic.tsx",
       "contentDigest": "sha256:47b780ea2f5a9b91dda247a942ee0718e22a4ccb358f7bcb694a612647f22fc5",
       "byteSize": 761
+    },
+    {
+      "path": "examples/progress-basic.tsx",
+      "contentDigest": "sha256:6ae45d99e509a334e2c90dc79f2a55d62fedab5e30aaab79d21342b823bbd80c",
+      "byteSize": 489
     },
     {
       "path": "examples/provider-basic.tsx",
@@ -326,12 +356,12 @@
     },
     {
       "path": "manifest.json",
-      "contentDigest": "sha256:555277b23955eec97e5c6d3d31372b751a4176f64f6959d426fdced6b8f0a13b",
-      "byteSize": 125410
+      "contentDigest": "sha256:172ac54924f56639d2a879bb78b434d1dc59b003ddaa3a5b3a340e6e43b104b4",
+      "byteSize": 133883
     },
     {
       "path": "overview.md",
-      "contentDigest": "sha256:24475bcff30cbdd7979b7dafaf0a8bd1b5f2cc8b1e534ea5181b0c3583f58d5f",
+      "contentDigest": "sha256:61a09ad2972bb906777560f48d43e6b598d52c06c52a1b4bde9b03bfe46e0b90",
       "byteSize": 581
     },
     {
@@ -366,7 +396,7 @@
     },
     {
       "path": "tokens.json",
-      "contentDigest": "sha256:6588413637df8d40c2c3f198423f5610e3032206e0136e116b89178e95d0888c",
+      "contentDigest": "sha256:a433bc1cc16834b05ee4b819006dc0d8fda8f65f3ec86a640863dcb9f9930407",
       "byteSize": 17025
     }
   ]

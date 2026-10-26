@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { Avatar } from "./avatar/avatar";
+import { AvatarGroup } from "./avatar-group/avatar-group";
 import { Badge } from "./badge/badge";
 import { Button } from "./button/button";
 import { Card, CardActions, CardContent, CardDescription, CardTitle } from "./card/card";
@@ -39,6 +40,25 @@ export const Avatars: Story = {
       <Avatar fallback="王" />
       <Avatar fallback="陈" size="lg" />
       <Avatar src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="示例头像" />
+    </Stack>
+  ),
+};
+
+export const AvatarGroupStory: Story = {
+  name: "AvatarGroup（头像组）",
+  render: () => (
+    <Stack direction="row" gap={4} wrap>
+      <AvatarGroup aria-label="项目成员">
+        <Avatar fallback="李" />
+        <Avatar fallback="王" />
+        <Avatar fallback="陈" />
+        <Avatar fallback="赵" />
+        <Avatar fallback="钱" />
+      </AvatarGroup>
+      <AvatarGroup aria-label="审阅者" size="sm">
+        <Avatar fallback="孙" />
+        <Avatar fallback="周" />
+      </AvatarGroup>
     </Stack>
   ),
 };

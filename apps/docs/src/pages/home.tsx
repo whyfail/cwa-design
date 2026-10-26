@@ -97,7 +97,7 @@ export function HomePage() {
           <div>
             <p className="site-eyebrow">THE BUILDING BLOCKS</p>
             <h2>从一个按钮，到完整界面。</h2>
-            <p>按任务组织的 30 个组件。真实属性、可操作示例与同源代码。</p>
+            <p>按任务组织的 33 个组件。真实属性、可操作示例与同源代码。</p>
           </div>
           <a className="text-link" href={href("/components/")}>
             查看全部组件 →

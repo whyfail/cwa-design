@@ -17,7 +17,7 @@ export function PageIntro({ route, eyebrow }: { route: SiteRoute; eyebrow?: stri
 const resourceCards = [
   {
     title: "组件契约",
-    description: "30 个组件的真实属性、材质、无障碍约束与示例索引。",
+    description: "33 个组件的真实属性、材质、无障碍约束与示例索引。",
     file: "manifest.json",
     icon: "code" as const,
   },
@@ -103,7 +103,7 @@ export function ArticlePage({ route }: { route: SiteRoute }) {
             <div className="link-card-grid">
               <a href={href("/components/")}>
                 <strong>选择组件</strong>
-                <p>查找 30 个组件与同源示例。</p>
+                <p>查找 33 个组件与同源示例。</p>
                 <Icon name="arrow" />
               </a>
               <a href={href("/themes/")}>
@@ -344,7 +344,12 @@ export function ArticlePage({ route }: { route: SiteRoute }) {
             <ul>
               <li>共享玻璃光学层：背景透射、边缘光、反射、内壁与独立投影。</li>
               <li>主题与偏好基础：focus、motion、深色页面与减少透明回退。</li>
-              <li>正式官网：真实静态路由、30 个组件详情、同源示例、搜索与主题实验室。</li>
+              <li>正式官网：真实静态路由、33 个组件详情、同源示例、搜索与主题实验室。</li>
+              <li>
+                第五轮新增 Progress 进度条：确定性与不确定进度、可见百分比、reduced-motion 回退。
+              </li>
+              <li>第六轮新增 Pagination 分页：当前页 aria-current、省略号窗口与边界禁用。</li>
+              <li>第七轮新增 AvatarGroup 头像组：重叠布局、+N 溢出计数与剩余数量播报。</li>
               <li>AI 资料：补全 API 与源码，按确切版本读取 Registry、Skill 与本地 MCP。</li>
             </ul>
             <a href={href("/release.json")} className="text-link">

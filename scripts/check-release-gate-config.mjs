@@ -35,6 +35,6 @@ const manifest = JSON.parse(
 console.log(
   `manifest: ${manifest.components.length} components, ${manifest.examples.length} examples, ${manifest.recipes.length} recipes; digest ${manifest.registryDigest.slice(0, 19)}`,
 );
-assert.equal(manifest.components.length, 30);
-assert.equal(manifest.examples.length, 32);
+assert.equal(manifest.components.length, 33);
+assert.equal(manifest.examples.length, 35);
 console.log("release gate config: dependency chain verified");

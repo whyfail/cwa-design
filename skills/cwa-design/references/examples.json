@@ -242,6 +242,22 @@
     "requiresProvider": true
   },
   {
+    "id": "avatar-group-basic",
+    "componentId": "avatar-group",
+    "framework": "react",
+    "title": "AvatarGroup 基础用法",
+    "compiled": true,
+    "imports": [
+      "@cwa-design/react"
+    ],
+    "needsStyles": true,
+    "contentDigest": "sha256:f9cf7fcdd72bb1d25dbc6061b89ba4beb6c9884b2423a086a011691d7163f7cd",
+    "sourcePath": "packages/registry/examples/avatar-group-basic.tsx",
+    "file": "examples/avatar-group-basic.tsx",
+    "exportName": "default",
+    "requiresProvider": true
+  },
+  {
     "id": "card-basic",
     "componentId": "card",
     "framework": "react",
@@ -287,6 +303,39 @@
     "contentDigest": "sha256:ef18e5b2fe3584cafb4fe1635ae11080d0756954b5960f0acc53665b32b454b3",
     "sourcePath": "packages/registry/examples/skeleton-basic.tsx",
     "file": "examples/skeleton-basic.tsx",
+    "exportName": "default",
+    "requiresProvider": true
+  },
+  {
+    "id": "progress-basic",
+    "componentId": "progress",
+    "framework": "react",
+    "title": "Progress 基础用法",
+    "compiled": true,
+    "imports": [
+      "@cwa-design/react"
+    ],
+    "needsStyles": true,
+    "contentDigest": "sha256:6ae45d99e509a334e2c90dc79f2a55d62fedab5e30aaab79d21342b823bbd80c",
+    "sourcePath": "packages/registry/examples/progress-basic.tsx",
+    "file": "examples/progress-basic.tsx",
+    "exportName": "default",
+    "requiresProvider": true
+  },
+  {
+    "id": "pagination-basic",
+    "componentId": "pagination",
+    "framework": "react",
+    "title": "Pagination 基础用法",
+    "compiled": true,
+    "imports": [
+      "@cwa-design/react",
+      "react"
+    ],
+    "needsStyles": true,
+    "contentDigest": "sha256:a7e78fc7e8b9695bad7ea1a78712ef3f02d0c81e71eff302fc3e25c4d0e761ff",
+    "sourcePath": "packages/registry/examples/pagination-basic.tsx",
+    "file": "examples/pagination-basic.tsx",
     "exportName": "default",
     "requiresProvider": true
   },

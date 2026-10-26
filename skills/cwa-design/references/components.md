@@ -1,4 +1,4 @@
-# 组件摘要（0.1.0-alpha.4）
+# 组件摘要（0.1.0-alpha.7）
 
 | id | 名称 | 用途 | 材质策略 |
 | --- | --- | --- | --- |
@@ -15,9 +15,12 @@
 | separator | Separator | 水平或垂直分隔线；非装饰性时保留 separator 语义。 | inherit-parent-surface |
 | badge | Badge | 状态或计数标签；tone 不能替代文本含义。 | inherit-parent-surface |
 | avatar | Avatar | 固定几何头像；无 src 时显示 fallback，图片加载由 Base UI 管理。 | inherit-parent-surface |
+| avatar-group | AvatarGroup | 重叠头像列；超出的头像合并为 +N 溢出指示并播报剩余数量。 | inherit-parent-surface |
 | card | Card | 内容卡片；使用显式分区组合标题、正文与操作。 | solid |
 | spinner | Spinner | 不确定进度指示；label 控制可访问名称。 | inherit-parent-surface |
 | skeleton | Skeleton | 固定占位几何；为加载中的内容预留宽高。 | inherit-parent-surface |
+| progress | Progress | 确定性进度条；value 缺省为不确定进度，label 控制可访问名称。 | inherit-parent-surface |
+| pagination | Pagination | 分页导航：当前页 aria-current、首尾页保留与省略号，边界禁用翻页按钮。 | inherit-parent-surface |
 | checkbox | Checkbox | 二态/不确定复选框；children 在 label 内渲染。 | inherit-parent-surface |
 | radio-group | RadioGroup | 单选选项组；方向键导航与隐藏表单 input 由 Base UI 提供。 | inherit-parent-surface |
 | switch | Switch | 即时二态设置；children 在 label 内渲染。 | inherit-parent-surface |

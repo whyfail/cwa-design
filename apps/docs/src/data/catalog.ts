@@ -149,6 +149,13 @@ export const catalog: Record<
     use: "展示图片与回退文字，按场景提供合适的可访问名称。",
     keywords: ["头像", "用户", "图片"],
   },
+  "avatar-group": {
+    zh: "头像组",
+    category: "数据展示",
+    description: "重叠展示一组人物头像，超出的合并为 +N 溢出计数。",
+    use: "协作者、群组成员等多人标识；溢出数量对辅助技术播报。",
+    keywords: ["头像组", "成员", "协作者", "avatar group", "溢出"],
+  },
   card: {
     zh: "卡片",
     category: "数据展示",
@@ -170,6 +177,13 @@ export const catalog: Record<
     use: "内容尚未返回时展示布局轮廓，避免不必要的页面跳动。",
     keywords: ["骨架", "占位", "加载"],
   },
+  progress: {
+    zh: "进度条",
+    category: "数据展示",
+    description: "量化展示长任务的当前进度，也支持不确定状态。",
+    use: "下载、上传、导入等可量化的等待；能拿到比例时优先于 Spinner。",
+    keywords: ["进度", "进度条", "progress", "下载", "上传"],
+  },
   alert: {
     zh: "提示信息",
     category: "反馈与浮层",
@@ -183,6 +197,13 @@ export const catalog: Record<
     description: "在同一上下文切换关联内容面板。",
     use: "对内容分组；用键盘在标签间移动，保持 panel 关联。",
     keywords: ["标签页", "页签", "tab", "导航"],
+  },
+  pagination: {
+    zh: "分页",
+    category: "导航",
+    description: "在数据列表与搜索结果间翻页，当前页与边界状态清晰。",
+    use: "长列表分页；首尾页常驻，省略号压缩长区间，边界禁用翻页。",
+    keywords: ["分页", "页码", "pagination", "翻页", "列表"],
   },
   dialog: {
     zh: "对话框",

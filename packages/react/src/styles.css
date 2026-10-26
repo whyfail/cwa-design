@@ -16,9 +16,12 @@
 @import "./separator/separator.css";
 @import "./badge/badge.css";
 @import "./avatar/avatar.css";
+@import "./avatar-group/avatar-group.css";
 @import "./card/card.css";
 @import "./spinner/spinner.css";
 @import "./skeleton/skeleton.css";
+@import "./progress/progress.css";
+@import "./pagination/pagination.css";
 @import "./checkbox/checkbox.css";
 @import "./radio-group/radio-group.css";
 @import "./switch/switch.css";

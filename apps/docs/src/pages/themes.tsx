@@ -3,7 +3,7 @@ import { useState } from "react";
 import { SAFE_ALTERNATIVE_HINT, supportState } from "../background-policy";
 import { CodeBlock } from "../components/code-block";
 import { GlassPlayground } from "../components/glass-playground";
-import { type SiteRoute } from "../routes";
+import type { SiteRoute } from "../routes";
 import {
   buildThemeOverrides,
   providerClassNameAttribute,

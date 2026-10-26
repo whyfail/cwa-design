@@ -27,9 +27,12 @@ const rootComponents: Record<string, string> = {
   Separator: "separator",
   Badge: "badge",
   Avatar: "avatar",
+  AvatarGroup: "avatar-group",
   Card: "card",
   Spinner: "spinner",
   Skeleton: "skeleton",
+  Progress: "progress",
+  Pagination: "pagination",
   Checkbox: "checkbox",
   RadioGroup: "radio-group",
   Switch: "switch",
@@ -47,11 +50,11 @@ const rootComponents: Record<string, string> = {
 };
 
 describe("P0 公共 API 计数与 metadata 一致性", () => {
-  it("30 个公共根组件全部实现并导出", () => {
+  it("33 个公共根组件全部实现并导出", () => {
     const missing = Object.keys(rootComponents).filter((name) => !(name in publicApi));
     expect(missing, "未导出的公共组件").toEqual([]);
     const exportedRoots = Object.keys(publicApi).filter((k) => k in rootComponents);
-    expect(exportedRoots.length).toBe(30);
+    expect(exportedRoots.length).toBe(33);
   });
 
   it("每个公共组件目录都有通过 schema 校验的 metadata", () => {

@@ -11,8 +11,8 @@ export function getSiteData() {
   const manifestPath = path.join(versionRoot, "manifest.json");
   if (!existsSync(manifestPath)) throw new Error(`Build the exact registry first: ${manifestPath}`);
   const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
-  if (manifest.libraryVersion !== version || manifest.components.length !== 30)
-    throw new Error("Docs require the matching 30-component release manifest");
+  if (manifest.libraryVersion !== version || manifest.components.length !== 33)
+    throw new Error("Docs require the matching 33-component release manifest");
   const sources = {};
   for (const artifact of manifest.artifacts ?? []) {
     const bytes = readFileSync(path.join(versionRoot, artifact.path));

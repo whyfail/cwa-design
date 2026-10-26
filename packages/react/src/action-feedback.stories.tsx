@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Alert } from "./alert/alert";
 import { Button } from "./button/button";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem } from "./dropdown-menu/dropdown-menu";
+import { Progress } from "./progress/progress";
 import { Stack } from "./stack/stack";
 import { createToastManager, ToastProvider } from "./toast/toast";
 
@@ -76,4 +77,14 @@ export const Alerts: Story = {
       </Stack>
     );
   },
+};
+
+export const Progresses: Story = {
+  render: () => (
+    <Stack gap={3} style={{ width: "16rem" }}>
+      <Progress value={65} label="下载进度" showValueLabel />
+      <Progress value={100} label="已完成" />
+      <Progress label="正在准备工作区" />
+    </Stack>
+  ),
 };

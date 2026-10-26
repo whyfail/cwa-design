@@ -1,4 +1,6 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { useState } from "react";
+import { Pagination } from "./pagination/pagination";
 import { SegmentedControl } from "./segmented-control/segmented-control";
 import { Slider } from "./slider/slider";
 import { Stack } from "./stack/stack";
@@ -61,4 +63,17 @@ export const SliderStory: Story = {
       <Slider defaultValue={60} min={0} max={100} step={5} aria-label="提示音音量" />
     </div>
   ),
+};
+
+export const PaginationStory: Story = {
+  name: "Pagination（分页导航）",
+  render: () => {
+    const [page, setPage] = useState(4);
+    return (
+      <div style={{ display: "grid", gap: 12, justifyItems: "center" }}>
+        <Text variant="caption">第 {page} 页，共 12 页</Text>
+        <Pagination pageCount={12} page={page} onPageChange={setPage} label="搜索结果分页" />
+      </div>
+    );
+  },
 };

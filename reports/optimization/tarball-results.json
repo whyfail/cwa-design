@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-10-08T01:25:57.574Z",
+  "generatedAt": "2026-10-26T16:04:24.222Z",
   "status": "passed",
   "node": "v24.21.0",
-  "version": "0.1.0-alpha.4",
+  "version": "0.1.0-alpha.7",
   "archive": {
-    "path": "/Users/wulei/Desktop/wl/cwa/cwa-design/apps/docs/dist/downloads/cwa-design-react-0.1.0-alpha.4.tgz",
-    "bytes": 56601,
-    "contentDigest": "sha256:45e959385fef7b69a8c75f72ca1127a531fe0ea22c3b2647174a10c7b86c4323",
-    "entryCount": 110,
+    "path": "/Users/wulei/Desktop/wl/cwa/cwa-design/apps/docs/dist/downloads/cwa-design-react-0.1.0-alpha.7.tgz",
+    "bytes": 62751,
+    "contentDigest": "sha256:8d590c2815cf2d16764ac55e9b29f886f7c0848fd183eb0c1d4485edc8cbb074",
+    "entryCount": 116,
     "publicEntriesPresent": true,
     "includesWorkspaceSource": false
   },
   "consumer": {
-    "directory": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-tarball-consumer-ycULv5",
+    "directory": "/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-tarball-consumer-IVEMC9",
     "dependencies": {
-      "@cwa-design/react": "file:./cwa-design-react-0.1.0-alpha.4.tgz",
+      "@cwa-design/react": "file:./cwa-design-react-0.1.0-alpha.7.tgz",
       "react": "19.3.0",
       "react-dom": "19.3.0"
     },
@@ -35,7 +35,7 @@
     "install": {
       "passed": true,
       "lockfile": "pnpm-lock.yaml",
-      "lockDigest": "sha256:959d1fb96d5c43f557e4d19efa1fd18f172eb040f270857aac1bfaffc9ee8225",
+      "lockDigest": "sha256:15d02a7f8da1c6778633fcf7cbf84121732407d54fc851f5e0c22d0e434da762",
       "noWorkspaceReferences": true
     },
     "typecheck": {
@@ -53,9 +53,9 @@
       ]
     },
     "installedPublicExportsAndSsrServer": {
-      "installedPackageRoot": "/private/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-tarball-consumer-ycULv5/node_modules/.pnpm/@cwa-design+react@file+cwa-design-react-0.1.0-alpha.4.tgz_@types+react@19.3.0_react-dom_5b78e8a09fca7054ec6f3b6a8df252f6/node_modules/@cwa-design/react",
-      "installedPackageVersion": "0.1.0-alpha.4",
-      "publicCssPath": "/private/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-tarball-consumer-ycULv5/node_modules/.pnpm/@cwa-design+react@file+cwa-design-react-0.1.0-alpha.4.tgz_@types+react@19.3.0_react-dom_5b78e8a09fca7054ec6f3b6a8df252f6/node_modules/@cwa-design/react/dist/styles.css",
+      "installedPackageRoot": "/private/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-tarball-consumer-IVEMC9/node_modules/.pnpm/@cwa-design+react@file+cwa-design-react-0.1.0-alpha.7.tgz_@types+react@19.3.0_react-dom_dba1b6b00eab294ca2b3c12486ae8f6d/node_modules/@cwa-design/react",
+      "installedPackageVersion": "0.1.0-alpha.7",
+      "publicCssPath": "/private/var/folders/pp/qgd6q8mx2bl6nld2scn3p29r0000gn/T/cwa-tarball-consumer-IVEMC9/node_modules/.pnpm/@cwa-design+react@file+cwa-design-react-0.1.0-alpha.7.tgz_@types+react@19.3.0_react-dom_dba1b6b00eab294ca2b3c12486ae8f6d/node_modules/@cwa-design/react/dist/styles.css",
       "packageIsWorkspaceLinked": false,
       "publicExports": [
         "AccountPanelRecipe",
@@ -63,6 +63,7 @@
         "AiWorkspaceRecipe",
         "Alert",
         "Avatar",
+        "AvatarGroup",
         "Badge",
         "Button",
         "Card",
@@ -81,8 +82,10 @@
         "IconButton",
         "Input",
         "MediaToolbarRecipe",
+        "Pagination",
         "Popover",
         "PopoverContent",
+        "Progress",
         "RadioGroup",
         "RadioItem",
         "SegmentedControl",
@@ -111,16 +114,16 @@
         "useOptionalCwaContext",
         "useToastManager"
       ],
-      "requiredExportsVerified": 50,
+      "requiredExportsVerified": 53,
       "ssrMarkupCharacters": 9857,
       "http": {
         "status": 200,
         "missingStatus": 404,
         "cssAssets": [
-          "/assets/index-C8NTT_dk.css"
+          "/assets/index-DNKJlgdW.css"
         ],
         "scriptAssets": [
-          "/assets/index-CsGRMI6g.js"
+          "/assets/index-CiHpRWOp.js"
         ]
       },
       "computedStyles": {
@@ -162,17 +165,17 @@
   "assets": {
     "files": [
       {
-        "file": "index-C8NTT_dk.css",
-        "bytes": 57584,
-        "gzipBytes": 6993
+        "file": "index-CiHpRWOp.js",
+        "bytes": 434584,
+        "gzipBytes": 138329
       },
       {
-        "file": "index-CsGRMI6g.js",
-        "bytes": 435060,
-        "gzipBytes": 138416
+        "file": "index-DNKJlgdW.css",
+        "bytes": 70167,
+        "gzipBytes": 8221
       }
     ],
-    "ssrBytes": 7161
+    "ssrBytes": 7121
   },
-  "elapsedMs": 5309
+  "elapsedMs": 3783
 }

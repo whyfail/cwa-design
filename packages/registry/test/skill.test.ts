@@ -171,7 +171,10 @@ describe("CWA Design Skill（T28）", () => {
     "0.1.0-alpha.1": "sha256:0d53ee4a9be2b78f95c90f291cf642939c96732be2a797719494acc2f4dafe40",
     "0.1.0-alpha.2": "sha256:957fadec2bb37a7e82c52ab658ecd851cd1730ea9e646cbc9908f89ee4c6dc2e",
     "0.1.0-alpha.3": "sha256:0dc7fb787657f33c19644704106c4e7e8fba626c40a31f4ea9f0beddd025203d",
-    // 0.1.0-alpha.4 是当前可编辑版本，不进入历史锚点。
+    "0.1.0-alpha.4": "sha256:0dc7fb787657f33c19644704106c4e7e8fba626c40a31f4ea9f0beddd025203d",
+    "0.1.0-alpha.5": "sha256:0dc7fb787657f33c19644704106c4e7e8fba626c40a31f4ea9f0beddd025203d",
+    "0.1.0-alpha.6": "sha256:0dc7fb787657f33c19644704106c4e7e8fba626c40a31f4ea9f0beddd025203d",
+    // 0.1.0-alpha.7 是当前可编辑版本，不进入历史锚点。
   };
 
   function mainSkillSha256(version: string, base: string): string {

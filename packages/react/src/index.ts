@@ -1,5 +1,6 @@
 export { Alert, type AlertProps, type AlertTone } from "./alert/alert";
 export { Avatar, type AvatarProps } from "./avatar/avatar";
+export { AvatarGroup, type AvatarGroupProps } from "./avatar-group/avatar-group";
 export { Badge, type BadgeProps, type BadgeTone } from "./badge/badge";
 export { Button, type ButtonProps, type ButtonSize, type ButtonVariant } from "./button/button";
 export {
@@ -30,11 +31,16 @@ export {
 } from "./icon-button/icon-button";
 export { Input, type InputProps } from "./input/input";
 export {
+  Pagination,
+  type PaginationProps,
+} from "./pagination/pagination";
+export {
   Popover,
   PopoverContent,
   type PopoverContentProps,
   type PopoverRootProps,
 } from "./popover/popover";
+export { Progress, type ProgressProps } from "./progress/progress";
 export {
   type CwaContextValue,
   CwaProvider,

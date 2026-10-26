@@ -43,6 +43,24 @@ const EXPECTED_HISTORICAL: Array<{ version: string; digest: string; examples: nu
     digest: "sha256:c737b9b370db155bf02ec2859cdf3b3b7544363d0bc29c602c076e01f1aa9167",
     examples: 32,
   },
+  {
+    // f450b93 发布版（第五轮冻结）：alpha.5 候选改动前从 dist 完整固化。
+    version: "0.1.0-alpha.4",
+    digest: "sha256:89fa672035ff6dded40573b81274804d8eb2ed6aa8473a30329912a769c9202a",
+    examples: 32,
+  },
+  {
+    // 第五轮验收版（第六轮冻结）：alpha.6 候选改动前从 dist 完整固化。
+    version: "0.1.0-alpha.5",
+    digest: "sha256:79d33eaea396e107c29e93aa182d14f36d23a08f1c37a3b649cac27bbe95dca6",
+    examples: 33,
+  },
+  {
+    // 第六轮验收版（第七轮冻结）：alpha.7 候选改动前从 dist 完整固化。
+    version: "0.1.0-alpha.6",
+    digest: "sha256:d1ca35585378d4c8e12e8d2f3838afc9e4c610996fa53d57ad83a7a7caf501f8",
+    examples: 34,
+  },
 ];
 
 describe("历史 Registry 快照（按版本使用可信）", () => {

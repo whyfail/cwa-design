@@ -1,48 +1,48 @@
 {
   "status": "complete",
-  "generatedAt": "2026-10-08T01:24:56.344Z",
+  "generatedAt": "2026-10-26T16:03:23.670Z",
   "base": "http://127.0.0.1:4173/cwa-design/",
   "release": {
-    "version": "0.1.0-alpha.4",
-    "commit": "ead3ebaf8415827927e0f1bf23c33e48fb552413",
+    "version": "0.1.0-alpha.7",
+    "commit": "8de68c7dc4cf8b7c0ee9b0ec20481fdbd58438f4",
     "dirty": true,
     "channel": "source",
     "sourceState": {
       "dirty": true,
-      "changedFiles": 42,
+      "changedFiles": 41,
       "sample": [
-        ".github/workflows/ci.yml",
-        ".github/workflows/deploy-pages.yml",
-        "apps/docs/src/components/glass-candidates.tsx",
-        "apps/docs/src/components/pattern-preview.tsx",
-        "apps/docs/src/styles/site.css",
+        "README.md",
+        "apps/docs/scripts/site-data.mjs",
+        "apps/docs/src/data/catalog.ts",
+        "apps/docs/src/pages/articles.tsx",
+        "apps/docs/src/pages/home.tsx",
+        "apps/docs/src/pages/themes.tsx",
         "packages/cli/package.json",
         "packages/mcp/package.json",
         "packages/mcp/test/mcp-client-test.mjs",
-        "packages/react/package.json",
-        "packages/react/src/docs-theme-contract.test.ts"
+        "packages/react/package.json"
       ]
     },
     "generatedState": {
       "dirty": true,
-      "changedFiles": 50,
+      "changedFiles": 60,
       "note": "跟踪在仓库中的生成物（skill references / 验证报告）在候选版构建期间允许有变化；与源码状态分开评估。",
       "sample": [
         "reports/optimization/composite-contrast-results.json",
         "reports/optimization/docs-browser-results.json",
+        "reports/optimization/responsive-browser-results.json",
+        "reports/optimization/runs/latest/composite-contrast-results.json",
+        "reports/optimization/runs/latest/docs-browser-results.json",
+        "reports/optimization/runs/latest/responsive-browser-results.json",
+        "reports/optimization/runs/latest/run-manifest.json",
+        "reports/optimization/runs/latest/tarball-results.json",
         "reports/optimization/static-site-results.json",
-        "reports/optimization/tarball-results.json",
-        "skills/cwa-design/references/components.md",
-        "skills/cwa-design/references/contracts/alert.json",
-        "skills/cwa-design/references/contracts/avatar.json",
-        "skills/cwa-design/references/contracts/badge.json",
-        "skills/cwa-design/references/contracts/button.json",
-        "skills/cwa-design/references/contracts/card.json"
+        "reports/optimization/tarball-results.json"
       ]
     },
-    "registryDigest": "sha256:6ca8d69f418c5168261df42b64a9d2b7145513fc9a219fcabd1211f33ad02cc6"
+    "registryDigest": "sha256:d61af8252c81be3fb05838dea85f4cbd705e27dcdf7e5223ed2996d1faf7b67c"
   },
-  "buildFingerprint": "sha256:abc1dc11c6b517c1349e02c7f2179c70f6fb201e19e1f6c11b9e665d7bcd6664",
+  "buildFingerprint": "sha256:557221ccb5e32cf2e877d3d955f335d8c223b9fb38b89936494aa2fe89ab5410",
   "axeVersion": "4.13.0",
   "browsers": [
     {
@@ -202,6 +202,15 @@
           }
         },
         {
+          "name": "component-avatar-group-demo",
+          "passed": true,
+          "details": {
+            "demos": 1,
+            "viewport": 1440,
+            "width": 1440
+          }
+        },
+        {
           "name": "component-card-demo",
           "passed": true,
           "details": {
@@ -221,6 +230,24 @@
         },
         {
           "name": "component-skeleton-demo",
+          "passed": true,
+          "details": {
+            "demos": 1,
+            "viewport": 1440,
+            "width": 1440
+          }
+        },
+        {
+          "name": "component-progress-demo",
+          "passed": true,
+          "details": {
+            "demos": 1,
+            "viewport": 1440,
+            "width": 1440
+          }
+        },
+        {
+          "name": "component-pagination-demo",
           "passed": true,
           "details": {
             "demos": 1,
@@ -603,7 +630,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -664,7 +691,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -900,7 +927,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -961,7 +988,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -1217,7 +1244,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -1444,7 +1471,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -1671,7 +1698,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -1900,7 +1927,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2010,7 +2037,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2146,7 +2173,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2247,7 +2274,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
@@ -2334,7 +2361,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2442,7 +2469,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2543,7 +2570,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2644,7 +2671,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2752,7 +2779,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2853,7 +2880,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -2961,7 +2988,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3062,7 +3089,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3177,7 +3204,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3200,6 +3227,93 @@
                   ],
                   "html": "<span class=\"cwa-design-avatar__fallback\">周</span>",
                   "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+                }
+              ]
+            }
+          ],
+          "passes": 53,
+          "severeCount": 0
+        },
+        {
+          "name": "component-avatar-group",
+          "url": "http://127.0.0.1:4173/cwa-design/components/avatar-group/",
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+              "nodes": [
+                {
+                  "target": [
+                    "a[aria-label=\"CWA Design 首页\"] > span"
+                  ],
+                  "html": "<span>CWA Design</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a:nth-child(1)"
+                  ],
+                  "html": "<a href=\"/cwa-design/docs/getting-started/\" class=\"\">上手</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".is-current[href$=\"components/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/components/\" class=\"is-current\">组件</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a[href$=\"design/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/design/\" class=\"\">设计</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a[href$=\"themes/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/themes/\" class=\"\">主题</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "a[href$=\"ai/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/ai/\" class=\"\">AI</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a[href$=\"resources/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/resources/\" class=\"\">资源</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "#base-ui-_R_3pq_ > span"
+                  ],
+                  "html": "<span>搜索文档</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "kbd"
+                  ],
+                  "html": "<kbd>⌘ K</kbd>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-version"
+                  ],
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
             }
@@ -3285,7 +3399,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3379,7 +3493,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3473,7 +3587,230 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ],
+          "passes": 53,
+          "severeCount": 0
+        },
+        {
+          "name": "component-progress",
+          "url": "http://127.0.0.1:4173/cwa-design/components/progress/",
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+              "nodes": [
+                {
+                  "target": [
+                    "a[aria-label=\"CWA Design 首页\"] > span"
+                  ],
+                  "html": "<span>CWA Design</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a:nth-child(1)"
+                  ],
+                  "html": "<a href=\"/cwa-design/docs/getting-started/\" class=\"\">上手</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".is-current[href$=\"components/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/components/\" class=\"is-current\">组件</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a[href$=\"design/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/design/\" class=\"\">设计</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a[href$=\"themes/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/themes/\" class=\"\">主题</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "a[href$=\"ai/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/ai/\" class=\"\">AI</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "nav > a[href$=\"resources/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/resources/\" class=\"\">资源</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "#base-ui-_R_3pq_ > span"
+                  ],
+                  "html": "<span>搜索文档</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "kbd"
+                  ],
+                  "html": "<kbd>⌘ K</kbd>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-version"
+                  ],
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".cwa-design-progress__value"
+                  ],
+                  "html": "<span class=\"cwa-design-progress__value\">65%</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".cwa-design-text"
+                  ],
+                  "html": "<span class=\"cwa-design-text cwa-design-text--caption cwa-design-text--default\">正在下载设计资源…</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                }
+              ]
+            }
+          ],
+          "passes": 54,
+          "severeCount": 0
+        },
+        {
+          "name": "component-pagination",
+          "url": "http://127.0.0.1:4173/cwa-design/components/pagination/",
+          "violations": [],
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+              "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=axeAPI",
+              "nodes": [
+                {
+                  "target": [
+                    "a[aria-label=\"CWA Design 首页\"] > span"
+                  ],
+                  "html": "<span>CWA Design</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-primary-nav > a:nth-child(1)"
+                  ],
+                  "html": "<a href=\"/cwa-design/docs/getting-started/\" class=\"\">上手</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".is-current[href$=\"components/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/components/\" class=\"is-current\">组件</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-primary-nav > a[href$=\"design/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/design/\" class=\"\">设计</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-primary-nav > a[href$=\"themes/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/themes/\" class=\"\">主题</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "a[href$=\"ai/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/ai/\" class=\"\">AI</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-primary-nav > a[href$=\"resources/\"]"
+                  ],
+                  "html": "<a href=\"/cwa-design/resources/\" class=\"\">资源</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "#base-ui-_R_3pq_ > span"
+                  ],
+                  "html": "<span>搜索文档</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "kbd"
+                  ],
+                  "html": "<kbd>⌘ K</kbd>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".site-version"
+                  ],
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    ".cwa-design-text"
+                  ],
+                  "html": "<span class=\"cwa-design-text cwa-design-text--caption cwa-design-text--default\">第 4 页，共 12 页</span>",
+                  "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+                },
+                {
+                  "target": [
+                    "button[aria-label=\"第 1 页\"]"
+                  ],
+                  "html": "<button aria-label=\"第 1 页\" type=\"button\" class=\"cwa-design-pagination__page\">1</button>",
+                  "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+                },
+                {
+                  "target": [
+                    "button[aria-label=\"第 3 页\"]"
+                  ],
+                  "html": "<button aria-label=\"第 3 页\" type=\"button\" class=\"cwa-design-pagination__page\">3</button>",
+                  "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+                },
+                {
+                  "target": [
+                    "button[aria-label=\"第 5 页\"]"
+                  ],
+                  "html": "<button aria-label=\"第 5 页\" type=\"button\" class=\"cwa-design-pagination__page\">5</button>",
+                  "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+                },
+                {
+                  "target": [
+                    "button[aria-label=\"第 12 页\"]"
+                  ],
+                  "html": "<button aria-label=\"第 12 页\" type=\"button\" class=\"cwa-design-pagination__page\">12</button>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
@@ -3560,7 +3897,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3654,7 +3991,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3755,7 +4092,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3849,7 +4186,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -3950,7 +4287,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
@@ -4037,7 +4374,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4145,7 +4482,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4253,7 +4590,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4412,7 +4749,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4534,7 +4871,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4642,7 +4979,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4743,7 +5080,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4844,7 +5181,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -4938,7 +5275,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -5032,7 +5369,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -5155,7 +5492,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -5256,7 +5593,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -5317,7 +5654,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -5469,7 +5806,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -5530,7 +5867,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -5680,7 +6017,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -5832,7 +6169,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -5893,7 +6230,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -6045,7 +6382,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -6146,7 +6483,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -6207,7 +6544,7 @@
                 },
                 {
                   "target": [
-                    ".panel-volume > div:nth-child(1) > span"
+                    ".panel-volume__header > span"
                   ],
                   "html": "<span>背景音量</span>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
@@ -6388,7 +6725,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -6591,7 +6928,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -6787,7 +7124,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -7004,7 +7341,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
@@ -7091,7 +7428,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
@@ -7178,7 +7515,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 }
               ]
@@ -7265,7 +7602,7 @@
                   "target": [
                     ".site-version"
                   ],
-                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.4</a>",
+                  "html": "<a class=\"site-version\" href=\"/cwa-design/changelog/\" title=\"当前源码候选\">0.1.0-alpha.7</a>",
                   "failureSummary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
                 },
                 {
@@ -7385,5 +7722,5 @@
     "Automated axe checks do not establish screen-reader usability or contrast over every composited glass background.",
     "Downloads and local example actions are tested without calling external business/model services."
   ],
-  "completedAt": "2026-10-08T01:25:16.092Z"
+  "completedAt": "2026-10-26T16:03:43.594Z"
 }

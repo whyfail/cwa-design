@@ -287,6 +287,34 @@
       "reviewRequired": true,
       "verificationScope": "真实线上URL的自动路由/浏览器/资源/下载检查，详见R23报告；人工视觉接受与设备/读屏验收独立记录",
       "authorization": "用户明确要求：提交，部署"
+    },
+    {
+      "id": "G01",
+      "title": "第五轮小版本升级：新增 Progress，发布 0.1.0-alpha.5",
+      "status": "verified",
+      "dependsOn": [],
+      "report": "reports/optimization/round-5-results.md",
+      "reviewRequired": true
+    },
+    {
+      "id": "G02",
+      "title": "第六轮小版本升级：新增 Pagination，发布 0.1.0-alpha.6",
+      "status": "verified",
+      "dependsOn": [
+        "G01"
+      ],
+      "report": "reports/optimization/round-6-results.md",
+      "reviewRequired": true
+    },
+    {
+      "id": "G03",
+      "title": "第七轮小版本升级：新增 AvatarGroup，发布 0.1.0-alpha.7",
+      "status": "verified",
+      "dependsOn": [
+        "G02"
+      ],
+      "report": "reports/optimization/round-7-results.md",
+      "reviewRequired": true
     }
   ],
   "releaseStatus": "deployed",

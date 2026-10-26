@@ -13,13 +13,13 @@
 | 包 | 说明 |
 | --- | --- |
 | `@cwa-design/tokens` | Token JSON 单一来源 → 生成 CSS 变量（light/dark、材质、motion 预设） |
-| `@cwa-design/react` | React 组件库，30 个公共组件与三个业务组合 |
+| `@cwa-design/react` | React 组件库，33 个公共组件与四个业务组合 |
 | `@cwa-design/registry` | Registry schema 与版本规则（AI 单一事实来源的契约层） |
 | `@cwa-design/mcp` | 只读 stdio MCP server（确切版本、源码/hash/分页；两代客户端已验证） |
 
 ## 使用（Alpha 形态）
 
-当前候选 `0.1.0-alpha.2` 尚未发布 npm。先通过源码 workspace 构建与示例使用；已部署网站可能仍为前一版本，不能以本地候选版本推断线上已更新。
+当前候选 `0.1.0-alpha.7` 尚未发布 npm。先通过源码 workspace 构建与示例使用；已部署网站可能仍为前一版本，不能以本地候选版本推断线上已更新。
 
 ```bash
 rtk proxy env NVMD_NODE_VERSION=24.21.0 corepack pnpm install --frozen-lockfile

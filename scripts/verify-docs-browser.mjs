@@ -27,7 +27,7 @@ const routes = await fetch(new URL("routes.json", base)).then((response) => {
   return response.json();
 });
 const components = routes.filter((route) => route.kind === "component");
-assert.equal(components.length, 30, "30 component routes required");
+assert.equal(components.length, 33, "33 component routes required");
 const htmlFingerprint = async () =>
   `sha256:${createHash("sha256")
     .update(await fetch(base).then((response) => response.text()))

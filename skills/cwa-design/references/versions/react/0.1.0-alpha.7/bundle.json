@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.1.0",
+  "libraryVersion": "0.1.0-alpha.7",
+  "registryDigest": "sha256:d61af8252c81be3fb05838dea85f4cbd705e27dcdf7e5223ed2996d1faf7b67c",
+  "digestMethod": "sha256-raw-file-bytes",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "contentDigest": "sha256:0dc7fb787657f33c19644704106c4e7e8fba626c40a31f4ea9f0beddd025203d",
+      "byteSize": 6716
+    },
+    {
+      "path": "references/index.json",
+      "contentDigest": "sha256:4db3e4bd8872b101e1caa21782ebdd9420da11139d775724f027073e151a3dc4",
+      "byteSize": 14055
+    }
+  ]
+}

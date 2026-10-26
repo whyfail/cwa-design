@@ -46,8 +46,8 @@ files = sorted(dist.rglob("*.html"))
 docs = {file: Document(file.read_text()) for file in files if "storybook" not in file.parts}
 errors = []
 component_pages = [file for file in docs if file.parent.parent.name == "components"]
-if len(component_pages) != 30:
-    errors.append(f"Expected 30 component details, found {len(component_pages)}")
+if len(component_pages) != 33:
+    errors.append(f"Expected 33 component details, found {len(component_pages)}")
 for file, doc in docs.items():
     name = str(file.relative_to(dist))
     if doc.h1 != 1:

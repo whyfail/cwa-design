@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.1.0",
-  "libraryVersion": "0.1.0-alpha.4",
+  "libraryVersion": "0.1.0-alpha.7",
   "framework": "react",
-  "registryDigest": "sha256:89fa672035ff6dded40573b81274804d8eb2ed6aa8473a30329912a769c9202a",
-  "generatedAt": "2026-10-06T03:37:15.675Z",
+  "registryDigest": "sha256:d61af8252c81be3fb05838dea85f4cbd705e27dcdf7e5223ed2996d1faf7b67c",
+  "generatedAt": "2026-10-26T16:00:39.715Z",
   "components": [
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "provider",
       "name": "CwaProvider",
@@ -97,7 +97,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "surface",
       "name": "Surface",
@@ -147,7 +147,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "button",
       "name": "Button",
@@ -225,7 +225,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "icon-button",
       "name": "IconButton",
@@ -305,7 +305,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "stack",
       "name": "Stack",
@@ -370,7 +370,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "text",
       "name": "Text",
@@ -433,7 +433,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "heading",
       "name": "Heading",
@@ -491,7 +491,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "field",
       "name": "Field",
@@ -550,7 +550,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "input",
       "name": "Input",
@@ -592,7 +592,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "textarea",
       "name": "Textarea",
@@ -634,7 +634,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "separator",
       "name": "Separator",
@@ -680,7 +680,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "badge",
       "name": "Badge",
@@ -734,7 +734,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "avatar",
       "name": "Avatar",
@@ -791,7 +791,56 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
+      "framework": "react",
+      "id": "avatar-group",
+      "name": "AvatarGroup",
+      "description": "重叠头像列；超出的头像合并为 +N 溢出指示并播报剩余数量。",
+      "typeName": "AvatarGroupProps",
+      "sourceTypePath": "packages/react/src/avatar-group/avatar-group.tsx#AvatarGroupProps",
+      "status": "stable-in-alpha",
+      "package": "@cwa-design/react",
+      "exports": [
+        "AvatarGroup"
+      ],
+      "importPath": "@cwa-design/react",
+      "stylePath": "@cwa-design/react/styles.css",
+      "props": {
+        "max": {
+          "type": "number",
+          "default": 3
+        },
+        "overflowLabel": {
+          "type": "string"
+        },
+        "size": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ]
+        }
+      },
+      "extends": [
+        "React.HTMLAttributes<HTMLDivElement>"
+      ],
+      "materialPolicy": "inherit-parent-surface",
+      "materialNotes": "重叠分隔用 surface 描边实现，不创建玻璃；材质继承父表面。",
+      "a11y": [
+        "group-role",
+        "overflow-count-announced",
+        "contrast-more"
+      ],
+      "examples": [
+        "avatar-group-basic"
+      ],
+      "runtimeDependencies": [],
+      "deprecated": false
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "card",
       "name": "Card",
@@ -908,7 +957,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "spinner",
       "name": "Spinner",
@@ -953,7 +1002,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "skeleton",
       "name": "Skeleton",
@@ -996,7 +1045,117 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
+      "framework": "react",
+      "id": "progress",
+      "name": "Progress",
+      "description": "确定性进度条；value 缺省为不确定进度，label 控制可访问名称。",
+      "typeName": "ProgressProps",
+      "sourceTypePath": "packages/react/src/progress/progress.tsx#ProgressProps",
+      "status": "stable-in-alpha",
+      "package": "@cwa-design/react",
+      "exports": [
+        "Progress"
+      ],
+      "importPath": "@cwa-design/react",
+      "stylePath": "@cwa-design/react/styles.css",
+      "props": {
+        "value": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number",
+          "default": 100
+        },
+        "label": {
+          "type": "string"
+        },
+        "showValueLabel": {
+          "type": "boolean",
+          "default": false
+        },
+        "size": {
+          "type": "enum",
+          "values": [
+            "sm",
+            "md"
+          ],
+          "default": "md"
+        }
+      },
+      "extends": [
+        "React.HTMLAttributes<HTMLDivElement>"
+      ],
+      "materialPolicy": "inherit-parent-surface",
+      "materialNotes": "仅进度图形，不创建玻璃；填充只动画 transform，尊重 reduced-motion。",
+      "a11y": [
+        "progressbar-semantics",
+        "label-or-decorative",
+        "reduced-motion",
+        "contrast-more"
+      ],
+      "examples": [
+        "progress-basic"
+      ],
+      "runtimeDependencies": [],
+      "deprecated": false
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "libraryVersion": "0.1.0-alpha.7",
+      "framework": "react",
+      "id": "pagination",
+      "name": "Pagination",
+      "description": "分页导航：当前页 aria-current、首尾页保留与省略号，边界禁用翻页按钮。",
+      "typeName": "PaginationProps",
+      "sourceTypePath": "packages/react/src/pagination/pagination.tsx#PaginationProps",
+      "status": "stable-in-alpha",
+      "package": "@cwa-design/react",
+      "exports": [
+        "Pagination"
+      ],
+      "importPath": "@cwa-design/react",
+      "stylePath": "@cwa-design/react/styles.css",
+      "props": {
+        "page": {
+          "type": "number"
+        },
+        "onPageChange": {
+          "type": "function",
+          "summary": "页码变化回调；参数已钳制到 [1, pageCount]"
+        },
+        "pageCount": {
+          "type": "number",
+          "required": true
+        },
+        "siblingCount": {
+          "type": "number",
+          "default": 1
+        },
+        "label": {
+          "type": "string"
+        }
+      },
+      "extends": [
+        "React.HTMLAttributes<HTMLElement>"
+      ],
+      "materialPolicy": "inherit-parent-surface",
+      "materialNotes": "页面按钮使用 secondary 凸起配方，当前页 accent 实色；不创建玻璃，材质继承父表面。",
+      "a11y": [
+        "navigation-landmark",
+        "aria-current-page",
+        "native-button-keyboard",
+        "contrast-more"
+      ],
+      "examples": [
+        "pagination-basic"
+      ],
+      "runtimeDependencies": [],
+      "deprecated": false
+    },
+    {
+      "schemaVersion": "1.1.0",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "checkbox",
       "name": "Checkbox",
@@ -1041,7 +1200,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "radio-group",
       "name": "RadioGroup",
@@ -1110,7 +1269,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "switch",
       "name": "Switch",
@@ -1155,7 +1314,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "select",
       "name": "Select",
@@ -1373,7 +1532,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "slider",
       "name": "Slider",
@@ -1414,7 +1573,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "tabs",
       "name": "Tabs",
@@ -1568,7 +1727,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "segmented-control",
       "name": "SegmentedControl",
@@ -1624,7 +1783,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "tooltip",
       "name": "Tooltip",
@@ -1668,7 +1827,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "popover",
       "name": "Popover",
@@ -1783,7 +1942,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "dropdown-menu",
       "name": "DropdownMenu",
@@ -1978,7 +2137,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "dialog",
       "name": "Dialog",
@@ -2089,7 +2248,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "sheet",
       "name": "Sheet",
@@ -2223,7 +2382,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "toast",
       "name": "ToastProvider",
@@ -2266,7 +2425,7 @@
     },
     {
       "schemaVersion": "1.1.0",
-      "libraryVersion": "0.1.0-alpha.4",
+      "libraryVersion": "0.1.0-alpha.7",
       "framework": "react",
       "id": "alert",
       "name": "Alert",
@@ -2567,6 +2726,22 @@
       "requiresProvider": true
     },
     {
+      "id": "avatar-group-basic",
+      "componentId": "avatar-group",
+      "framework": "react",
+      "title": "AvatarGroup 基础用法",
+      "compiled": true,
+      "imports": [
+        "@cwa-design/react"
+      ],
+      "needsStyles": true,
+      "contentDigest": "sha256:f9cf7fcdd72bb1d25dbc6061b89ba4beb6c9884b2423a086a011691d7163f7cd",
+      "sourcePath": "packages/registry/examples/avatar-group-basic.tsx",
+      "file": "examples/avatar-group-basic.tsx",
+      "exportName": "default",
+      "requiresProvider": true
+    },
+    {
       "id": "card-basic",
       "componentId": "card",
       "framework": "react",
@@ -2612,6 +2787,39 @@
       "contentDigest": "sha256:ef18e5b2fe3584cafb4fe1635ae11080d0756954b5960f0acc53665b32b454b3",
       "sourcePath": "packages/registry/examples/skeleton-basic.tsx",
       "file": "examples/skeleton-basic.tsx",
+      "exportName": "default",
+      "requiresProvider": true
+    },
+    {
+      "id": "progress-basic",
+      "componentId": "progress",
+      "framework": "react",
+      "title": "Progress 基础用法",
+      "compiled": true,
+      "imports": [
+        "@cwa-design/react"
+      ],
+      "needsStyles": true,
+      "contentDigest": "sha256:6ae45d99e509a334e2c90dc79f2a55d62fedab5e30aaab79d21342b823bbd80c",
+      "sourcePath": "packages/registry/examples/progress-basic.tsx",
+      "file": "examples/progress-basic.tsx",
+      "exportName": "default",
+      "requiresProvider": true
+    },
+    {
+      "id": "pagination-basic",
+      "componentId": "pagination",
+      "framework": "react",
+      "title": "Pagination 基础用法",
+      "compiled": true,
+      "imports": [
+        "@cwa-design/react",
+        "react"
+      ],
+      "needsStyles": true,
+      "contentDigest": "sha256:a7e78fc7e8b9695bad7ea1a78712ef3f02d0c81e71eff302fc3e25c4d0e761ff",
+      "sourcePath": "packages/registry/examples/pagination-basic.tsx",
+      "file": "examples/pagination-basic.tsx",
       "exportName": "default",
       "requiresProvider": true
     },
@@ -3070,6 +3278,14 @@
       "sourceDigest": "sha256:0b6f38aa9979061b1394a6a156c68196b8ba5fd387b3e8ecb84d8811f98a0644"
     },
     {
+      "path": "examples/avatar-group-basic.tsx",
+      "mimeType": "text/plain",
+      "contentDigest": "sha256:f9cf7fcdd72bb1d25dbc6061b89ba4beb6c9884b2423a086a011691d7163f7cd",
+      "byteSize": 815,
+      "sourcePath": "packages/registry/examples/avatar-group-basic.tsx",
+      "sourceDigest": "sha256:f9cf7fcdd72bb1d25dbc6061b89ba4beb6c9884b2423a086a011691d7163f7cd"
+    },
+    {
       "path": "examples/card-basic.tsx",
       "mimeType": "text/plain",
       "contentDigest": "sha256:e1416406f09729d6ccd188c7a8b1239080aff90fc31174aef4ffb441b0d3e071",
@@ -3092,6 +3308,22 @@
       "byteSize": 373,
       "sourcePath": "packages/registry/examples/skeleton-basic.tsx",
       "sourceDigest": "sha256:ef18e5b2fe3584cafb4fe1635ae11080d0756954b5960f0acc53665b32b454b3"
+    },
+    {
+      "path": "examples/progress-basic.tsx",
+      "mimeType": "text/plain",
+      "contentDigest": "sha256:6ae45d99e509a334e2c90dc79f2a55d62fedab5e30aaab79d21342b823bbd80c",
+      "byteSize": 489,
+      "sourcePath": "packages/registry/examples/progress-basic.tsx",
+      "sourceDigest": "sha256:6ae45d99e509a334e2c90dc79f2a55d62fedab5e30aaab79d21342b823bbd80c"
+    },
+    {
+      "path": "examples/pagination-basic.tsx",
+      "mimeType": "text/plain",
+      "contentDigest": "sha256:a7e78fc7e8b9695bad7ea1a78712ef3f02d0c81e71eff302fc3e25c4d0e761ff",
+      "byteSize": 528,
+      "sourcePath": "packages/registry/examples/pagination-basic.tsx",
+      "sourceDigest": "sha256:a7e78fc7e8b9695bad7ea1a78712ef3f02d0c81e71eff302fc3e25c4d0e761ff"
     },
     {
       "path": "examples/checkbox-basic.tsx",
@@ -3248,15 +3480,15 @@
     {
       "path": "tokens.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:6588413637df8d40c2c3f198423f5610e3032206e0136e116b89178e95d0888c",
+      "contentDigest": "sha256:a433bc1cc16834b05ee4b819006dc0d8fda8f65f3ec86a640863dcb9f9930407",
       "byteSize": 17025,
       "sourcePath": "packages/tokens/src/tokens.json",
-      "sourceDigest": "sha256:bb09e0ef8cb013774ad5061b036a5754c8dc3c56ed44d4568ba17e9d99e528ae"
+      "sourceDigest": "sha256:7af3ecdaddc463a0663f7085783bf4ae45d4f3b68842be36af2e3f85af1a74a8"
     },
     {
       "path": "contracts/provider.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:8ff61fc01e4f76e13f63d77de8e28f881b9cbbdefe8073ed21193c53cec4997a",
+      "contentDigest": "sha256:01dc6af949e89e21324130fb8fdd5871bc8ba18d4a2fb97a7a6a85a4233b195e",
       "byteSize": 2249,
       "sourcePath": "packages/react/src/provider/provider.meta.ts",
       "sourceDigest": "sha256:1337b8385436a9f32da89ae479383f20e07a89d037218a1b8880d3d5f0d16e2f"
@@ -3264,7 +3496,7 @@
     {
       "path": "contracts/surface.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:b1fe3fd2ecd2065c93691625b1abf91cd4e5099643ad990c11013ac98190b5b2",
+      "contentDigest": "sha256:b87bb0c33b05333357795e90e26fe577c5f9781cc0f4e913ce8687f7aba7f958",
       "byteSize": 2338,
       "sourcePath": "packages/react/src/surface/surface.meta.ts",
       "sourceDigest": "sha256:a67ccd02fc71479abb0f5882115b7c88ad93457a23dcbe56a095371de144a029"
@@ -3272,7 +3504,7 @@
     {
       "path": "contracts/button.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:f31a8d353f4a7e81353bb0f9d02c37fa60c1b45e605caaeee9f3c37d6ecdd4d8",
+      "contentDigest": "sha256:cf2df20d61b425de4a9b2d297cda23f588714d3139bbb4aa00320b0698b37ac1",
       "byteSize": 1931,
       "sourcePath": "packages/react/src/button/button.meta.ts",
       "sourceDigest": "sha256:43f8d2d68bd1ef4c5ede99281dc1ad08be81e8cbeb5d899d7c3da0d6b9f78704"
@@ -3280,7 +3512,7 @@
     {
       "path": "contracts/icon-button.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:b1622deb06923a56ff17c4f672ff62c844c4027b821069c17eea620e4627ca4e",
+      "contentDigest": "sha256:b4263181be786501e382fb003e6de4e1af717cc30b83bf5b2530cf2302a0787d",
       "byteSize": 1884,
       "sourcePath": "packages/react/src/icon-button/icon-button.meta.ts",
       "sourceDigest": "sha256:24e71e0561905fc4139149f26dbcfc86b76a7641956eeb9c646822e11f45092c"
@@ -3288,7 +3520,7 @@
     {
       "path": "contracts/stack.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:139d8a1594d7d5cd6d6834ff445f9ff58225a7cc2552bd9b2ab6cb5604b19804",
+      "contentDigest": "sha256:9f992de133f34e564e845d5ae5d0ec2686ef68187c025d1d646cb7aded13e001",
       "byteSize": 1491,
       "sourcePath": "packages/react/src/stack/stack.meta.ts",
       "sourceDigest": "sha256:37c69f8e777df5f456273f741e09bc444fbfd96665e95678ee191e30c06b0811"
@@ -3296,7 +3528,7 @@
     {
       "path": "contracts/text.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:30f5507c9dd90039cc6ef1fbc5fb9ab1140ac298ad14ba87406b9ee1c53f9723",
+      "contentDigest": "sha256:df291337c6afafb9f82e250343f817d5a23ba9392fabab27277128e18cc5cab7",
       "byteSize": 1421,
       "sourcePath": "packages/react/src/text/text.meta.ts",
       "sourceDigest": "sha256:6c1190b1b460c220a8485b6e4e909f6dd74d246ba1231c1e8ab92be11c3178aa"
@@ -3304,7 +3536,7 @@
     {
       "path": "contracts/heading.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:cb860ddfd0597f1b47bc80d06c676fc9e54f6663f96fd762d368c55e47c55526",
+      "contentDigest": "sha256:ec95aeb5ee9e7029d769b38125fc26688d3616cf979e669b7b81264c8f6cf20d",
       "byteSize": 1349,
       "sourcePath": "packages/react/src/heading/heading.meta.ts",
       "sourceDigest": "sha256:3b9233d5c477b49f55df4b3198533b2b8f327974591971c0ac96288fe547bc6f"
@@ -3312,7 +3544,7 @@
     {
       "path": "contracts/field.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:647b38df55844e5c022cdb4e8163575a69d63520bede9cb37ab2845fdf6f870d",
+      "contentDigest": "sha256:25c905826b25287e155573b97bd7727b3d9afcdbad9b9bc56e261b11ce7a0028",
       "byteSize": 1485,
       "sourcePath": "packages/react/src/field/field.meta.ts",
       "sourceDigest": "sha256:88749ffbd9143d39d70df14eb3b5928c1629c34b7a9bd0e9a979c13c2efe212c"
@@ -3320,7 +3552,7 @@
     {
       "path": "contracts/input.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:554d1e5562a1f8f4bb58f4e63e4811cb42945b4f7edc878646379fc0f975f4f7",
+      "contentDigest": "sha256:9b1b96f032880cb24f00bf820d8d6c04282642383ab652349bc34ccfbc9125dd",
       "byteSize": 1301,
       "sourcePath": "packages/react/src/input/input.meta.ts",
       "sourceDigest": "sha256:9ed7f4b9ca5ea47126a86f51335db717862bb09c033fc2ec93b89f803ac6e5d1"
@@ -3328,7 +3560,7 @@
     {
       "path": "contracts/textarea.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:6256ef69194479b7a46b14a605cbd0e78ad23374315e280963c6ed251aab1d77",
+      "contentDigest": "sha256:220ace61c2e342fd07a7d0079d9129be291592b597efb33151375b2de5526d1b",
       "byteSize": 1311,
       "sourcePath": "packages/react/src/textarea/textarea.meta.ts",
       "sourceDigest": "sha256:e92ebf03b684a2e6c5ea6e8782d5dc0494f9bcaf1b16857397e7d5b86e8bfd58"
@@ -3336,7 +3568,7 @@
     {
       "path": "contracts/separator.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:1a94950df0a2f65629004052577784a41a40d8b8f2118fe927fda675fe510875",
+      "contentDigest": "sha256:14acfb3623e1cf7746969fea22ff7dbad08a1c7bd51217dc1e506949658333c8",
       "byteSize": 1169,
       "sourcePath": "packages/react/src/separator/separator.meta.ts",
       "sourceDigest": "sha256:ab4555cf6a325b33a1f733916e6b00559ef87ae2d3cbe5f37e4b2b0cc88e1ac0"
@@ -3344,7 +3576,7 @@
     {
       "path": "contracts/badge.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:b1f17272837e8c57c92485b9d77f419bc1a09a1732f3e561500a1187b6b7be89",
+      "contentDigest": "sha256:a24f1887e2095203596abd6a2942819da6de14316e66eb17f2b17292ba792b70",
       "byteSize": 1309,
       "sourcePath": "packages/react/src/badge/badge.meta.ts",
       "sourceDigest": "sha256:40bbc57eef52d9ca5e85ceaf2dfee923514fddeef98f2766826b4db7bd1c12ca"
@@ -3352,15 +3584,23 @@
     {
       "path": "contracts/avatar.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:d88ab3d62833ae8c3a1695ea4de71b4bd0ea9ae43e60a1c50af84bc06ad72f1c",
+      "contentDigest": "sha256:0e0b2a667752490e89de564355cd61f5e8ad6d0bad5c1bf125b702f6f481e60a",
       "byteSize": 1318,
       "sourcePath": "packages/react/src/avatar/avatar.meta.ts",
       "sourceDigest": "sha256:19bd6348899a094ab8cac68e54fdda4aff019993bbe7fef01c59b3a473ed6953"
     },
     {
+      "path": "contracts/avatar-group.json",
+      "mimeType": "application/json",
+      "contentDigest": "sha256:eb940ea2519889221ee8df90cbb65963da676178de337487389b1a809a176131",
+      "byteSize": 1195,
+      "sourcePath": "packages/react/src/avatar-group/avatar-group.meta.ts",
+      "sourceDigest": "sha256:b75226dadbe94cb04bb233d3a9dd966180679597d8cf9da00343a06b4f73f4b2"
+    },
+    {
       "path": "contracts/card.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:45aef9730501e4b128bb836ab49c14c373bacc480cd29f238b9618ca12036b6a",
+      "contentDigest": "sha256:8899a09363138e4128b741c9a6a9b8769acb022eb0a3fb5644fe306c75340f76",
       "byteSize": 3184,
       "sourcePath": "packages/react/src/card/card.meta.ts",
       "sourceDigest": "sha256:9f61da812fb95e6767a50e400439e35064c19b1f1225bdd029e3ae9314753ed8"
@@ -3368,7 +3608,7 @@
     {
       "path": "contracts/spinner.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:b73f093e50f6d2c4f60d2562055799949afb78e7700de8605caf6d41dc28d074",
+      "contentDigest": "sha256:c21f5f83bf92374ef9cef37d8081be9345b8c4cde61105e6497224ebccdacd5a",
       "byteSize": 1041,
       "sourcePath": "packages/react/src/spinner/spinner.meta.ts",
       "sourceDigest": "sha256:9b59ab8a1d0b803f023855df65190b12e21fee54bea9623f9fb3b00de4b0a216"
@@ -3376,15 +3616,31 @@
     {
       "path": "contracts/skeleton.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:883b618d77b98115c12094961907b95c27a62e43f3b77153b51aea25aab214fb",
+      "contentDigest": "sha256:3a45014955d58b5c1305042f4a5c4643186901ca3d96bbe903289bacd11c1b7c",
       "byteSize": 1061,
       "sourcePath": "packages/react/src/skeleton/skeleton.meta.ts",
       "sourceDigest": "sha256:ab3623afa7ffe703b131069a70926e06abbbca0e7bea977cbc48047eb43a96fa"
     },
     {
+      "path": "contracts/progress.json",
+      "mimeType": "application/json",
+      "contentDigest": "sha256:5ae3bbe80405edb8d1ead888ee121d80ef8c9461579228d6043a233ef78bc628",
+      "byteSize": 1331,
+      "sourcePath": "packages/react/src/progress/progress.meta.ts",
+      "sourceDigest": "sha256:3239ee1dd70bc8043385fd8a8989e73568d6fa252bd8c7d13b68e1fb8776ce0f"
+    },
+    {
+      "path": "contracts/pagination.json",
+      "mimeType": "application/json",
+      "contentDigest": "sha256:be45fdb2c10bb063520c5a88fcf2543b878be01a7bf96eb3f550aafefb72f505",
+      "byteSize": 1395,
+      "sourcePath": "packages/react/src/pagination/pagination.meta.ts",
+      "sourceDigest": "sha256:23013ec7f6855532a6b07eea5dc31d9d38b108df48d0407c41ed788e4c33a237"
+    },
+    {
       "path": "contracts/checkbox.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:839f230c2ee732288c4a6e2aded94601f066529944e68b1ba5c8e78f384406cd",
+      "contentDigest": "sha256:e991fe1475bc317cc409fe981cf5c7197adffe03de8f8e45aa4b8cf0f75062ce",
       "byteSize": 1301,
       "sourcePath": "packages/react/src/checkbox/checkbox.meta.ts",
       "sourceDigest": "sha256:03d0c748b0a0ef6ddaf3013903f7983f131e4cc5212727c89e480279a2757c59"
@@ -3392,7 +3648,7 @@
     {
       "path": "contracts/radio-group.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:daf3cd6366f063d41eff52b6a1d6ae71e8da83a3e839694867d584da0c8bbed3",
+      "contentDigest": "sha256:55abb624a6898822403b36525047d401ed2353b32f5f26c6c9c6de1b648be9df",
       "byteSize": 1992,
       "sourcePath": "packages/react/src/radio-group/radio-group.meta.ts",
       "sourceDigest": "sha256:954fcc1ba2253c60d3494a8bf5c5b6eac887ffc51ef8c787e4633a0d3c7de9cd"
@@ -3400,7 +3656,7 @@
     {
       "path": "contracts/switch.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:eea1ee730b05aeb59d7dee1a637f17b27c7b7c5c943afca91bff13c2a2e2a692",
+      "contentDigest": "sha256:89a430a20cc320887f5a2b2172926ce94f32e852fdc59e54792f4d0222596841",
       "byteSize": 1254,
       "sourcePath": "packages/react/src/switch/switch.meta.ts",
       "sourceDigest": "sha256:22e6455f847fcbf3ccbfe23793d614c36eabc34ddb4ab23e81964aa0527b30c5"
@@ -3408,7 +3664,7 @@
     {
       "path": "contracts/select.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:88a5b5b6cdbbec95b67641b620dd8c9acffc6db128c0f5c43224d1beebb24bbe",
+      "contentDigest": "sha256:5164bcfc3fab95c000ea5e432f5a309cbc29edd04fa4c93cb9e7dae23acdf789",
       "byteSize": 8861,
       "sourcePath": "packages/react/src/select/select.meta.ts",
       "sourceDigest": "sha256:38c7857b6993a308fadd2f64c9f74e0b21ae7c62aa01cce72f42cb635f78a2de"
@@ -3416,7 +3672,7 @@
     {
       "path": "contracts/slider.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:a6033446dcdcb2fd563033dfe9938ef6a84e0cfa00054e0d97b91df9b792ad4c",
+      "contentDigest": "sha256:7698888f4caad4afaf0abb80040ab92da412ce2a7d91ddfff0c290f20880c28b",
       "byteSize": 1274,
       "sourcePath": "packages/react/src/slider/slider.meta.ts",
       "sourceDigest": "sha256:f43a5f71e024b279a11505601ea620ebbb8d9e03a738932ea83f609891a06a66"
@@ -3424,7 +3680,7 @@
     {
       "path": "contracts/tabs.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:9cfd843fcd57d746a8d847b17748121e0f5268874d708e607cbdfc862b68445f",
+      "contentDigest": "sha256:5e33f8ebefbb06ed975446bdb5f9161eb2f89a667a122ce73f4df774b4898e83",
       "byteSize": 4881,
       "sourcePath": "packages/react/src/tabs/tabs.meta.ts",
       "sourceDigest": "sha256:7040ca16f59c37503268685f70bcc913608b0a0c86164f7946f8ec190895b774"
@@ -3432,7 +3688,7 @@
     {
       "path": "contracts/segmented-control.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:59777b4610626e632c4f3af15ce84402313b07efdb9f0bf8caeb590a620849a2",
+      "contentDigest": "sha256:634431b2ce889623b151b02494c7b5a401f70d85a5b9b1ce2b6aab9b65124228",
       "byteSize": 1561,
       "sourcePath": "packages/react/src/segmented-control/segmented-control.meta.ts",
       "sourceDigest": "sha256:17449dab69830e3f69fc4c12b81d0c4e3e216837a9248f05457ce85fcad14b45"
@@ -3440,7 +3696,7 @@
     {
       "path": "contracts/tooltip.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:eb2db56d14f51a8957746420ea7cfca1b00332385a17c9e4b97f46a5ad5b1d0b",
+      "contentDigest": "sha256:01ada2b5ab8676dfd747c8eec48bf69583c907e05604f3a638a2838c23d74a56",
       "byteSize": 1234,
       "sourcePath": "packages/react/src/tooltip/tooltip.meta.ts",
       "sourceDigest": "sha256:009747f10137b85f20605883f07795a778709bed09247e32267e44c85cc6d2fe"
@@ -3448,7 +3704,7 @@
     {
       "path": "contracts/popover.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:b8d087e1c2b36a21ed6589dbd92754d27b720143e1f488fc24348c1e07434807",
+      "contentDigest": "sha256:73b4fc759f5416201e15a8328ae3133d2c4700249aac1c9d4c306281c5dfc628",
       "byteSize": 4077,
       "sourcePath": "packages/react/src/popover/popover.meta.ts",
       "sourceDigest": "sha256:af86602f25cad7c97672cea8e67cfa798528a9aa378349d3587eb15d7f05d902"
@@ -3456,7 +3712,7 @@
     {
       "path": "contracts/dropdown-menu.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:c54f208b53d5f1942eb1cd7072cf7152da453bce4f3ea7ecd76f9642fee069e9",
+      "contentDigest": "sha256:0306eee325e2b9d85d8822bff61b26574841127a14833bad475a29261d93448b",
       "byteSize": 7218,
       "sourcePath": "packages/react/src/dropdown-menu/dropdown-menu.meta.ts",
       "sourceDigest": "sha256:8cdc2c2506c757910e128ef4a4c2fdc5fba7d11c5b4257a87fe0fca098120428"
@@ -3464,7 +3720,7 @@
     {
       "path": "contracts/dialog.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:d571ce1afabeb3bf6766a891b155b390c9ff49e43d7c63835b5f03b39096aa36",
+      "contentDigest": "sha256:3674ba732d1b0f6507b0d0e7b1ee603ace5cb0a58e648de45cce548fc6d59094",
       "byteSize": 3976,
       "sourcePath": "packages/react/src/dialog/dialog.meta.ts",
       "sourceDigest": "sha256:2c312fe69008b980be67c623151037a7f56ccfd216641e90119928b2be8ebc76"
@@ -3472,7 +3728,7 @@
     {
       "path": "contracts/sheet.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:d906e3367e31905302f327080d4c6ced7a4b858a9336d7d61d7d6951f579fb47",
+      "contentDigest": "sha256:b389e5c57a0978282ced9f942f88d5fe94d8d9190c6dbbb43ceee3e4ec1016b0",
       "byteSize": 4399,
       "sourcePath": "packages/react/src/sheet/sheet.meta.ts",
       "sourceDigest": "sha256:3340106402e3ee99490e71991c5fcf8fba1bd18260cea14fd173ec7c83ac9542"
@@ -3480,7 +3736,7 @@
     {
       "path": "contracts/toast.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:7deb0212551adb821b1761a8a5e2a62614aeceb7ba212b9e4d8d9001e6b5c034",
+      "contentDigest": "sha256:8ce12a9badb1b01b0a10c14e965fcf8268efc4293e1ab44af48d26d2b35d9e76",
       "byteSize": 1264,
       "sourcePath": "packages/react/src/toast/toast.meta.ts",
       "sourceDigest": "sha256:c73d844712181f0a2a9a59b404e3d1aecc3329855da7400608cec88b43e0d4ec"
@@ -3488,7 +3744,7 @@
     {
       "path": "contracts/alert.json",
       "mimeType": "application/json",
-      "contentDigest": "sha256:6e65f881a44bbdc1964104712d01797621d4aaf5f5f922c9a47f9a08bb14a736",
+      "contentDigest": "sha256:33a2e6fce71a215c13d335335a445565c061c8b8542e946fe77db34125a363ca",
       "byteSize": 1453,
       "sourcePath": "packages/react/src/alert/alert.meta.ts",
       "sourceDigest": "sha256:f74e2d67d76e8536332132a120fd0b02c442fd47ad3356b37520333e758667ec"
