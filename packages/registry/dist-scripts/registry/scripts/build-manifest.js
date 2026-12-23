@@ -188,7 +188,6 @@ export function compileSources(files) {
             module: "esnext",
             target: "es2022",
             skipLibCheck: true,
-            esModuleInterop: true,
             paths: {
                 "@cwa-design/react": [path.join(repoRoot, "packages/react/dist/index.d.ts")],
                 react: [path.join(repoRoot, "packages/react/node_modules/@types/react/index.d.ts")],
